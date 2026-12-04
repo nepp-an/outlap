@@ -166,6 +166,16 @@ export default function RootLayout({
       lang="en"
       className={`dark ${geist.variable} ${geistMono.variable} ${chakraPetch.variable}`}
     >
+      <head>
+        {/* Same header snippet as Alovra; Outlap has its own pvuv site id. */}
+        <script
+          defer
+          src="https://www.pvuv.ai/f.js"
+          data-site="WK9AGdKv"
+          data-api="https://in.pvuv.ai"
+          data-exclude="/admin/*,/kit/*"
+        />
+      </head>
       <body className="bg-lc-void text-lc-chalk antialiased">
         {/* Old links to "/" go on to the game at /play before the home page is drawn (forward-to-game.ts) */}
         <script dangerouslySetInnerHTML={{ __html: FORWARD_TO_GAME }} />

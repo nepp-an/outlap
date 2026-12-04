@@ -24,9 +24,8 @@ export default function PrivacyPage() {
     <SitePage>
       <SiteIntro title="Privacy">
         <p className={LEAD}>
-          Outlap has no ads and no third-party trackers. This unofficial fork does not run player accounts, online lap
-          boards, usage telemetry, or a first-party room server. You can play without an account and without giving a
-          name. The official LibreCorsa service at{" "}
+          Outlap has no ads. This unofficial fork does not run player accounts, online lap boards, or a first-party room
+          server. You can play without an account and without giving a name. The official LibreCorsa service at{" "}
           <a href={UPSTREAM_URL} className={TEXT_LINK}>
             librecorsa.org
           </a>{" "}
@@ -51,13 +50,21 @@ export default function PrivacyPage() {
             and game assets). It is not used here as an account, leaderboard, usage, or room-relay backend.
           </li>
           <li>
+            <span className={B}>Site analytics.</span> We use{" "}
+            <a href="https://www.pvuv.ai/" className={TEXT_LINK}>
+              pvuv.ai
+            </a>{" "}
+            to understand how the site is used (for example, which pages are visited). It may collect technical data such
+            as pages viewed and a truncated hash of the IP address. We do not sell your personal data.
+          </li>
+          <li>
             <span className={B}>Friend rooms (optional).</span> If you open a friend room, the game may use a public
             PeerJS broker to introduce players to each other. That broker can see participant IP addresses. After that,
             the session is peer-to-peer. This fork does not run its own room server or TURN relay.
           </li>
           <li>
             <span className={B}>What this host does not run.</span> There are no Outlap accounts, no online lap boards,
-            no scheduled races, and no usage or live-player totals collected by this site.
+            no scheduled races, and this host does not collect its own usage or live-player totals.
           </li>
         </ul>
       </SiteSection>
