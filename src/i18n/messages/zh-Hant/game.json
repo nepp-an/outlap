@@ -176,7 +176,7 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} 項手動頒發",
     "recordDetail": "{boards}：點擊檢視賽道",
-    "ogDetail": "曾於物理 V1 駕駛 LibreCorsa",
+    "ogDetail": "曾於物理 V1 駕駛 Outlap",
     "bulbDetailNote": "點子貢獻者：{note}",
     "bulbDetail": "點子或社群貢獻",
     "creator": "創作者",
@@ -230,7 +230,7 @@
     "eraDetail": "採用 2026 物理模型，因此操控感受近似 2026 賽車，而非該車款當年的實際手感。",
     "modBadge": "模組",
     "mod": "已安裝的模組",
-    "modDetail": "來自你安裝的模組套件，套用於遊戲內的車輛模型。LibreCorsa 尚未驗證此模組，其單圈紀錄不會上傳至線上圈速榜。"
+    "modDetail": "來自你安裝的模組套件，套用於遊戲內的車輛模型。Outlap 尚未驗證此模組。本 fork 沒有線上圈速榜，這些單圈紀錄只會留在你的裝置上。"
   },
   "carClass": {
     "f1": "方程式開輪賽車",
@@ -255,7 +255,7 @@
     "scanDetail": "由社群 3D 模型自動轉換：道路、路緣石、緩衝區與護欄皆自網格擷取，細節可能與真實場地略有差異。",
     "modBadge": "模組",
     "mod": "已安裝的模組",
-    "modDetail": "來自你安裝的模組套件。LibreCorsa 尚未驗證此模組，其單圈紀錄不會上傳至線上圈速榜。"
+    "modDetail": "來自你安裝的模組套件。Outlap 尚未驗證此模組。本 fork 沒有線上圈速榜，這些單圈紀錄只會留在你的裝置上。"
   },
   "circuitType": {
     "permanent": "常設賽道",
@@ -801,8 +801,8 @@
     "raceStarted": "該場賽事已經開始，請加入下一場。",
     "raceTaken": "你已在另一個視窗中參與這場賽事。",
     "raceBad": "無法加入賽事，請重新載入遊戲後再試。",
-    "raceUpdate": "LibreCorsa 已更新，請重新整理頁面以加入賽事。",
-    "versionMismatch": "此房間執行不同版本的 LibreCorsa，房內所有人都需要重新整理頁面。",
+    "raceUpdate": "Outlap 已更新，請重新整理頁面以加入賽事。",
+    "versionMismatch": "此房間執行不同版本的 Outlap，房內所有人都需要重新整理頁面。",
     "roomServerUnreachable": "無法連線至房間伺服器。請檢查網路連線後重試，或改用「進階」中的手動連線。",
     "idle": "建立房間並分享連結，或輸入好友代碼加入。",
     "openingRoom": "正在建立房間 {code}……",

@@ -772,7 +772,7 @@
       "createLabel": "إنشاء حساب بمفتاح مرور",
       "createHint": "دون حاجة إلى طريقة دخول أخرى",
       "create": "إنشاء",
-      "needsBrowserCode": "تسجيل الدخول عبر {providers} يحتاج إلى متصفح. سجّل الدخول في librecorsa.org/account، واختر «عرض رمز»، ثم اكتبه هنا.",
+      "needsBrowserCode": "هذا الفرع لا يقدّم حسابات. تسجيل الدخول الرسمي إلى LibreCorsa عبر {providers} يكون في المتصفح على librecorsa.org/account.",
       "needsBrowser": "تسجيل الدخول عبر {providers} يحتاج إلى متصفح."
     },
     "signedIn": {
@@ -814,7 +814,7 @@
       "combinePasskey": "الدمج مع حساب لديه مفتاح مرور",
       "combinePasskeyHint": "تنضم أسماؤه وأجهزته وحفظه إلى هذا الحساب",
       "usePasskey": "استخدام مفتاح المرور",
-      "desktopOthers": "يمكن إضافة طرق دخول أخرى في librecorsa.org/account عبر المتصفح."
+      "desktopOthers": "هذا الفرع لا يقدّم حسابات. يمكن إضافة طرق الدخول الرسمية الأخرى لـ LibreCorsa على librecorsa.org/account في المتصفح."
     },
     "devices": {
       "title": "الأجهزة",

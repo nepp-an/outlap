@@ -23,7 +23,7 @@
     "unread": "(pembaruan belum dibaca)",
     "sections": "Bagian",
     "skip": "Lewati ke konten",
-    "heading": "LibreCorsa: simulator balap sumber terbuka gratis di browser",
+    "heading": "Outlap: fork tidak resmi dari LibreCorsa, di peramban Anda",
     "drive": "Mengemudi",
     "prompts": {
       "move": "Pindah",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Donasi",
-      "hint": "Agar LibreCorsa tetap gratis dan servernya tetap jalan",
-      "label": "Donasi: dukung LibreCorsa dan para modder pembuat sirkuit dan mobilnya"
+      "hint": "Dukung proyek LibreCorsa yang asli",
+      "label": "Donasi: dukung proyek LibreCorsa yang asli dan para modder yang membuat sirkuit serta mobilnya"
     },
     "whatsNew": {
       "intro": "Catatan patch dan pembaruan terbaru.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Simulator balap browser gratis dan sumber terbuka.",
       "addMod": "Tambahkan mod milikmu",
-      "addModText": "Kamu sudah membuat mod mobil atau sirkuit dan ingin melihatnya di LibreCorsa? Kirimi aku email di <mail>{email}</mail> beserta tautannya. Setiap modder akan dicantumkan namanya di dalam game.",
+      "addModText": "Fork tidak resmi ini tidak menerima kiriman baru ke katalog resmi. Proyek hulu ada di librecorsa.org. Kode sumber fork ini ada di GitHub.",
       "modders": "Para modder",
       "moddersText": "Sirkuit dan mobil adalah karya mereka, digunakan atas izin mereka. Jika kamu menyukai salah satunya, kamu bisa berterima kasih langsung kepada pembuatnya.",
       "contributors": "Kontributor kode",

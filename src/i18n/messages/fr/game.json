@@ -176,7 +176,7 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} manuel(s)",
     "recordDetail": "{boards}: touchez pour voir les circuits",
-    "ogDetail": "A conduit LibreCorsa sur la Physique V1",
+    "ogDetail": "A conduit Outlap en physique V1",
     "bulbDetailNote": "Contributeur d’idées : {note}",
     "bulbDetail": "Idée ou contribution de la communauté",
     "creator": "Créateur",
@@ -230,7 +230,7 @@
     "eraDetail": "Roule sur la physique 2026, donc se conduit comme une voiture de 2026 plutôt que comme à son époque.",
     "modBadge": "MOD",
     "mod": "Mods installés",
-    "modDetail": "Issue d’un pack de mods que vous avez installé, basée sur l’un des modèles de véhicules du jeu. LibreCorsa ne l’a pas vérifiée, et ses tours ne figurent pas dans les classements en ligne."
+    "modDetail": "Issu d’un pack de mods que vous avez installé, sur l’un des modèles de véhicule du jeu. Outlap ne l’a pas vérifié. Ce fork n’a pas de classements en ligne, ces tours restent donc sur votre appareil."
   },
   "carClass": {
     "f1": "Formule monoplace",
@@ -255,7 +255,7 @@
     "scanDetail": "Converti automatiquement depuis un modèle 3D de la communauté : la route, les vibreurs, les zones de dégagement et les barrières sont tracés d’après le maillage, donc certains détails peuvent différer du vrai site.",
     "modBadge": "MOD",
     "mod": "Mods installés",
-    "modDetail": "Issu d’un pack de mods que vous avez installé. LibreCorsa ne l’a pas vérifié, et ses tours ne figurent pas dans les classements en ligne."
+    "modDetail": "Issu d’un pack de mods que vous avez installé. Outlap ne l’a pas vérifié. Ce fork n’a pas de classements en ligne, ces tours restent donc sur votre appareil."
   },
   "circuitType": {
     "permanent": "Permanent",
@@ -801,8 +801,8 @@
     "raceStarted": "Cette course a démarré sans vous. Rejoignez la suivante.",
     "raceTaken": "Vous participez déjà à cette course dans une autre fenêtre.",
     "raceBad": "Impossible de rejoindre la course. Rechargez le jeu et réessayez.",
-    "raceUpdate": "LibreCorsa a été mis à jour. Rechargez la page pour rejoindre la course.",
-    "versionMismatch": "Ce salon utilise une autre version de LibreCorsa. Tout le monde doit recharger la page.",
+    "raceUpdate": "Outlap a été mis à jour. Rechargez la page pour rejoindre la course.",
+    "versionMismatch": "Cette salle utilise une autre version d’Outlap. Tous ses participants doivent recharger la page.",
     "roomServerUnreachable": "Impossible de joindre le serveur du salon. Vérifiez votre connexion et réessayez, ou utilisez une connexion manuelle dans Avancé.",
     "idle": "Créez un salon et envoyez le lien, ou rejoignez-en un avec le code d’un ami.",
     "openingRoom": "Ouverture du salon {code}…",

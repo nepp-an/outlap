@@ -772,7 +772,7 @@
       "createLabel": "Créer un compte avec une clé d’accès",
       "createHint": "Aucune autre connexion nécessaire",
       "create": "Créer",
-      "needsBrowserCode": "La connexion avec {providers} nécessite un navigateur. Connectez-vous sur librecorsa.org/account, choisissez Afficher un code et saisissez-le ici.",
+      "needsBrowserCode": "Ce fork ne propose pas de comptes. La connexion officielle LibreCorsa avec {providers} se fait dans le navigateur, sur librecorsa.org/account.",
       "needsBrowser": "La connexion avec {providers} nécessite un navigateur."
     },
     "signedIn": {
@@ -814,7 +814,7 @@
       "combinePasskey": "Fusionner avec un compte qui a une clé d’accès",
       "combinePasskeyHint": "Ses noms, appareils et sa sauvegarde rejoignent ce compte",
       "usePasskey": "Utiliser la clé",
-      "desktopOthers": "D’autres méthodes de connexion peuvent être ajoutées sur librecorsa.org/account dans un navigateur."
+      "desktopOthers": "Ce fork ne propose pas de comptes. D’autres connexions officielles LibreCorsa peuvent être ajoutées sur librecorsa.org/account, dans un navigateur."
     },
     "devices": {
       "title": "Appareils",

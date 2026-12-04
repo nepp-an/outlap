@@ -772,7 +772,7 @@
       "createLabel": "Crear una cuenta con una passkey",
       "createHint": "No hace falta otro método de inicio de sesión",
       "create": "Crear",
-      "needsBrowserCode": "Iniciar sesión con {providers} requiere un navegador. Inicia sesión en librecorsa.org/account, elige Mostrar un código y escríbelo aquí.",
+      "needsBrowserCode": "Este fork no ofrece cuentas. El inicio de sesión oficial de LibreCorsa con {providers} está en librecorsa.org/account, en el navegador.",
       "needsBrowser": "Iniciar sesión con {providers} requiere un navegador."
     },
     "signedIn": {
@@ -814,7 +814,7 @@
       "combinePasskey": "Combinar con una cuenta que tiene una passkey",
       "combinePasskeyHint": "Sus nombres, dispositivos y datos guardados se unen a esta cuenta",
       "usePasskey": "Usar passkey",
-      "desktopOthers": "Otros métodos de inicio de sesión se pueden añadir en librecorsa.org/account desde un navegador."
+      "desktopOthers": "Este fork no ofrece cuentas. Otros inicios de sesión oficiales de LibreCorsa se pueden añadir en librecorsa.org/account, en el navegador."
     },
     "devices": {
       "title": "Dispositivos",

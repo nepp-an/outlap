@@ -772,7 +772,7 @@
       "createLabel": "Konto mit einem Passkey erstellen",
       "createHint": "Keine andere Anmeldung nötig",
       "create": "Erstellen",
-      "needsBrowserCode": "Die Anmeldung mit {providers} braucht einen Browser. Melde dich auf librecorsa.org/account an, wähle „Code anzeigen“ und gib ihn hier ein.",
+      "needsBrowserCode": "Dieser Fork bietet keine Konten an. Die offizielle LibreCorsa-Anmeldung mit {providers} erfolgt im Browser unter librecorsa.org/account.",
       "needsBrowser": "Die Anmeldung mit {providers} braucht einen Browser."
     },
     "signedIn": {
@@ -814,7 +814,7 @@
       "combinePasskey": "Mit einem Konto mit Passkey zusammenführen",
       "combinePasskeyHint": "Dessen Namen, Geräte und Spielstand kommen zu diesem Konto",
       "usePasskey": "Passkey nutzen",
-      "desktopOthers": "Weitere Anmeldungen kannst du auf librecorsa.org/account im Browser hinzufügen."
+      "desktopOthers": "Dieser Fork bietet keine Konten an. Weitere offizielle LibreCorsa-Anmeldungen kannst du auf librecorsa.org/account im Browser hinzufügen."
     },
     "devices": {
       "title": "Geräte",

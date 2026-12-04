@@ -23,7 +23,7 @@
     "unread": "(okunmamış güncellemeler)",
     "sections": "Bölümler",
     "skip": "İçeriğe geç",
-    "heading": "LibreCorsa: tarayıcında ücretsiz, açık kaynaklı yarış simülatörü",
+    "heading": "Outlap: LibreCorsa'nın resmi olmayan fork'u, tarayıcında",
     "drive": "Sür",
     "prompts": {
       "move": "Gezin",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Bağış yap",
-      "hint": "LibreCorsa ücretsiz kalsın, sunucular çalışsın",
-      "label": "Bağış yap: LibreCorsa’yı ve pistleri ile arabaları yapan modcuları destekle"
+      "hint": "Orijinal LibreCorsa projesini destekle",
+      "label": "Bağış: orijinal LibreCorsa projesini ve pistlerini ve arabalarını yapan modder'ları destekle"
     },
     "whatsNew": {
       "intro": "Yama notları ve son güncellemeler.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Ücretsiz, açık kaynaklı tarayıcı yarış simülatörü.",
       "addMod": "Modunu ekle",
-      "addModText": "Bir araç veya pist modu yaptın ve LibreCorsa’da görmek mi istiyorsun? Bağlantısıyla birlikte bana <mail>{email}</mail> adresinden e-posta gönder. Her mod yapımcısı oyunda adıyla anılır.",
+      "addModText": "Bu resmi olmayan fork, resmi katalog için yeni gönderimleri kabul etmez. Üst proje librecorsa.org adresindedir. Bu fork'un kaynağı GitHub'dadır.",
       "modders": "Mod yapımcıları",
       "moddersText": "Pistler ve araçlar onların emeği, izinleriyle kullanılıyor. Beğendiğin bir iş varsa yapımcısına doğrudan teşekkür edebilirsin.",
       "contributors": "Koda katkıda bulunanlar",

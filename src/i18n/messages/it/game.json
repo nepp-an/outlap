@@ -176,7 +176,7 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} manuali",
     "recordDetail": "{boards}: tocca per vedere le piste",
-    "ogDetail": "Ha guidato LibreCorsa con la fisica V1",
+    "ogDetail": "Ha guidato Outlap con la fisica V1",
     "bulbDetailNote": "Autore di idee: {note}",
     "bulbDetail": "Idea o contributo della community",
     "creator": "Creatore",
@@ -230,7 +230,7 @@
     "eraDetail": "Usa la fisica 2026, quindi si comporta come un’auto del 2026 e non come nella sua stagione.",
     "modBadge": "MOD",
     "mod": "Mod installate",
-    "modDetail": "Da un pacchetto mod che hai installato, su uno dei modelli di veicolo del gioco. LibreCorsa non l’ha verificato e i suoi giri restano fuori dalle classifiche online."
+    "modDetail": "Da un pacchetto mod che hai installato, su uno dei modelli di veicolo del gioco. Outlap non l'ha verificato. Questo fork non ha classifiche online, quindi quei giri restano sul tuo dispositivo."
   },
   "carClass": {
     "f1": "Formula monoposto",
@@ -255,7 +255,7 @@
     "scanDetail": "Convertito automaticamente da un modello 3D della community: strada, cordoli, vie di fuga e barriere sono ricavati dalla mesh, quindi i dettagli possono differire dal circuito reale.",
     "modBadge": "MOD",
     "mod": "Mod installate",
-    "modDetail": "Da un pacchetto mod che hai installato. LibreCorsa non l’ha verificato e i suoi giri restano fuori dalle classifiche online."
+    "modDetail": "Da un pacchetto mod che hai installato. Outlap non l'ha verificato. Questo fork non ha classifiche online, quindi quei giri restano sul tuo dispositivo."
   },
   "circuitType": {
     "permanent": "Permanente",
@@ -801,8 +801,8 @@
     "raceStarted": "Quella gara è partita senza di te. Unisciti alla prossima.",
     "raceTaken": "Sei già in questa gara in un’altra finestra.",
     "raceBad": "Impossibile unirsi alla gara. Ricarica il gioco e riprova.",
-    "raceUpdate": "LibreCorsa è stato aggiornato. Ricarica la pagina per unirti alla gara.",
-    "versionMismatch": "Questa stanza usa un’altra versione di LibreCorsa. Tutti devono ricaricare la pagina.",
+    "raceUpdate": "Outlap è stato aggiornato. Ricarica la pagina per unirti alla gara.",
+    "versionMismatch": "Questa stanza usa un'altra versione di Outlap. Tutti i partecipanti devono ricaricare la pagina.",
     "roomServerUnreachable": "Impossibile raggiungere il server delle stanze. Controlla la connessione e riprova, oppure usa una connessione manuale in Avanzate.",
     "idle": "Crea una stanza e invia il link, oppure unisciti con il codice di un amico.",
     "openingRoom": "Apertura della stanza {code}…",

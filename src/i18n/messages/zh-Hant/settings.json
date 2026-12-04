@@ -772,7 +772,7 @@
       "createLabel": "以通行密鑰建立帳號",
       "createHint": "不需要其他登入方式",
       "create": "建立",
-      "needsBrowserCode": "{providers} 登入需要使用瀏覽器。請前往 librecorsa.org/account 登入，選擇「顯示代碼」，再於此輸入。",
+      "needsBrowserCode": "本 fork 不提供帳號。官方 LibreCorsa 的 {providers} 登入請在瀏覽器前往 librecorsa.org/account。",
       "needsBrowser": "{providers} 登入需要使用瀏覽器。"
     },
     "signedIn": {
@@ -814,7 +814,7 @@
       "combinePasskey": "與已有通行密鑰的帳號合併",
       "combinePasskeyHint": "其車手名稱、裝置與存檔會併入此帳號",
       "usePasskey": "使用通行密鑰",
-      "desktopOthers": "其他登入方式可在瀏覽器前往 librecorsa.org/account 新增。"
+      "desktopOthers": "本 fork 不提供帳號。其他官方 LibreCorsa 登入方式可在瀏覽器前往 librecorsa.org/account 新增。"
     },
     "devices": {
       "title": "裝置",

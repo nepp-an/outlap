@@ -772,7 +772,7 @@
       "createLabel": "Crea un account con una passkey",
       "createHint": "Non serve nessun altro accesso",
       "create": "Crea",
-      "needsBrowserCode": "L’accesso con {providers} richiede un browser. Accedi su librecorsa.org/account, scegli Mostra un codice e digitalo qui.",
+      "needsBrowserCode": "Questo fork non offre account. L'accesso ufficiale a LibreCorsa con {providers} è su librecorsa.org/account, nel browser.",
       "needsBrowser": "L’accesso con {providers} richiede un browser."
     },
     "signedIn": {
@@ -814,7 +814,7 @@
       "combinePasskey": "Unisci a un account che ha una passkey",
       "combinePasskeyHint": "I suoi nomi, dispositivi e salvataggio entrano in questo account",
       "usePasskey": "Usa passkey",
-      "desktopOthers": "Altri accessi si possono aggiungere da un browser su librecorsa.org/account."
+      "desktopOthers": "Questo fork non offre account. Altri accessi ufficiali a LibreCorsa si possono aggiungere su librecorsa.org/account, nel browser."
     },
     "devices": {
       "title": "Dispositivi",

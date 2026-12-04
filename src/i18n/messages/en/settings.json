@@ -772,7 +772,7 @@
       "createLabel": "Create an account with a passkey",
       "createHint": "No other sign-in needed",
       "create": "Create",
-      "needsBrowserCode": "{providers} sign-in needs a browser. Sign in at librecorsa.org/account, choose Show a code, and type it here.",
+      "needsBrowserCode": "This fork does not offer accounts. Official LibreCorsa sign-in with {providers} is at librecorsa.org/account in a browser.",
       "needsBrowser": "{providers} sign-in needs a browser."
     },
     "signedIn": {
@@ -814,7 +814,7 @@
       "combinePasskey": "Combine with an account that has a passkey",
       "combinePasskeyHint": "Its names, devices and save join this account",
       "usePasskey": "Use passkey",
-      "desktopOthers": "Other sign-ins can be added at librecorsa.org/account in a browser."
+      "desktopOthers": "This fork does not offer accounts. Other official LibreCorsa sign-ins can be added at librecorsa.org/account in a browser."
     },
     "devices": {
       "title": "Devices",

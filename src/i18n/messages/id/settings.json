@@ -772,7 +772,7 @@
       "createLabel": "Buat akun dengan passkey",
       "createHint": "Tanpa cara masuk lain",
       "create": "Buat",
-      "needsBrowserCode": "Masuk dengan {providers} membutuhkan browser. Masuk di librecorsa.org/account, pilih Tampilkan kode, lalu ketik di sini.",
+      "needsBrowserCode": "Fork ini tidak menyediakan akun. Masuk resmi LibreCorsa dengan {providers} ada di librecorsa.org/account, di peramban.",
       "needsBrowser": "Masuk dengan {providers} membutuhkan browser."
     },
     "signedIn": {
@@ -814,7 +814,7 @@
       "combinePasskey": "Gabungkan dengan akun yang punya passkey",
       "combinePasskeyHint": "Nama, perangkat, dan simpanannya masuk ke akun ini",
       "usePasskey": "Pakai passkey",
-      "desktopOthers": "Cara masuk lain bisa ditambahkan di librecorsa.org/account lewat browser."
+      "desktopOthers": "Fork ini tidak menyediakan akun. Cara masuk resmi LibreCorsa lainnya dapat ditambahkan di librecorsa.org/account, di peramban."
     },
     "devices": {
       "title": "Perangkat",

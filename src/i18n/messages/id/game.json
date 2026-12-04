@@ -176,7 +176,7 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} manual",
     "recordDetail": "{boards}: ketuk untuk melihat sirkuit",
-    "ogDetail": "Mengemudikan LibreCorsa di Fisika V1",
+    "ogDetail": "Menyetir Outlap pada Fisika V1",
     "bulbDetailNote": "Kontributor Ide: {note}",
     "bulbDetail": "Ide atau kontribusi komunitas",
     "creator": "Pembuat",
@@ -230,7 +230,7 @@
     "eraDetail": "Menggunakan fisika 2026, sehingga pengendaliannya seperti mobil 2026, bukan seperti pada musim aslinya.",
     "modBadge": "MOD",
     "mod": "Mod terpasang",
-    "modDetail": "Dari paket mod yang kamu pasang, berbasis salah satu model kendaraan game. LibreCorsa belum memeriksanya, dan lap-nya tidak masuk ke papan waktu lap daring."
+    "modDetail": "Dari paket mod yang Anda pasang, pada salah satu model kendaraan permainan. Outlap belum memeriksanya. Fork ini tidak memiliki papan waktu daring, jadi putaran itu tetap di perangkat Anda."
   },
   "carClass": {
     "f1": "Formula Open-Wheel",
@@ -255,7 +255,7 @@
     "scanDetail": "Dikonversi otomatis dari model 3D komunitas: jalan, kerb, area run-off, dan pembatas ditelusuri dari mesh, sehingga detailnya bisa berbeda dari sirkuit aslinya.",
     "modBadge": "MOD",
     "mod": "Mod terpasang",
-    "modDetail": "Dari paket mod yang kamu pasang. LibreCorsa belum memeriksanya, dan lap-nya tidak masuk ke papan waktu lap daring."
+    "modDetail": "Dari paket mod yang Anda pasang. Outlap belum memeriksanya. Fork ini tidak memiliki papan waktu daring, jadi putaran itu tetap di perangkat Anda."
   },
   "circuitType": {
     "permanent": "Permanen",
@@ -801,8 +801,8 @@
     "raceStarted": "Balapan itu sudah dimulai tanpamu. Gabung ke balapan berikutnya.",
     "raceTaken": "Kamu sudah berada di balapan ini pada jendela lain.",
     "raceBad": "Gagal bergabung ke balapan. Muat ulang game dan coba lagi.",
-    "raceUpdate": "LibreCorsa telah diperbarui. Muat ulang halaman untuk bergabung ke balapan.",
-    "versionMismatch": "Ruang ini menjalankan versi LibreCorsa yang berbeda. Semua pemain di dalamnya perlu memuat ulang halaman.",
+    "raceUpdate": "Outlap telah diperbarui. Muat ulang halaman untuk bergabung ke balapan.",
+    "versionMismatch": "Ruangan ini menjalankan versi Outlap yang berbeda. Semua orang di dalamnya perlu memuat ulang halaman.",
     "roomServerUnreachable": "Tidak dapat menghubungi server ruang. Periksa koneksimu dan coba lagi, atau gunakan koneksi manual di bawah Lanjutan.",
     "idle": "Buat ruang dan kirim tautannya, atau gabung dengan kode temanmu.",
     "openingRoom": "Membuka ruang {code}…",

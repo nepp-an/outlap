@@ -176,7 +176,7 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} thủ công",
     "recordDetail": "{boards}: chạm để xem đường đua",
-    "ogDetail": "Đã lái LibreCorsa trên Vật lý V1",
+    "ogDetail": "Đã lái Outlap trên vật lý V1",
     "bulbDetailNote": "Đóng góp ý tưởng: {note}",
     "bulbDetail": "Ý tưởng hoặc đóng góp cho cộng đồng",
     "creator": "Người tạo",
@@ -230,7 +230,7 @@
     "eraDetail": "Chạy trên mô hình vật lý 2026, nên cảm giác lái giống xe năm 2026 hơn là như ở mùa giải gốc của nó.",
     "modBadge": "MOD",
     "mod": "Mod đã cài",
-    "modDetail": "Từ gói mod bạn đã cài, dùng một trong các mô hình xe của trò chơi. LibreCorsa chưa kiểm tra gói này và thành tích vòng sẽ không xuất hiện trên bảng xếp hạng trực tuyến."
+    "modDetail": "Từ gói mod bạn đã cài, trên một trong các mô hình xe của trò chơi. Outlap chưa kiểm tra. Fork này không có bảng xếp hạng trực tuyến, nên các vòng đó ở lại trên thiết bị của bạn."
   },
   "carClass": {
     "f1": "Xe công thức bánh hở",
@@ -255,7 +255,7 @@
     "scanDetail": "Chuyển đổi tự động từ mô hình 3D cộng đồng: mặt đường, gờ lề, vùng thoát hiểm và rào chắn được dựng lại từ lưới nên chi tiết có thể khác ngoài đời thực.",
     "modBadge": "MOD",
     "mod": "Mod đã cài",
-    "modDetail": "Từ gói mod bạn đã cài. LibreCorsa chưa kiểm tra gói này và thành tích vòng sẽ không xuất hiện trên bảng xếp hạng trực tuyến."
+    "modDetail": "Từ gói mod bạn đã cài. Outlap chưa kiểm tra. Fork này không có bảng xếp hạng trực tuyến, nên các vòng đó ở lại trên thiết bị của bạn."
   },
   "circuitType": {
     "permanent": "Cố định",
@@ -801,8 +801,8 @@
     "raceStarted": "Cuộc đua đó đã bắt đầu mà chưa có bạn. Hãy tham gia lượt tiếp theo.",
     "raceTaken": "Bạn đã ở trong cuộc đua này ở một cửa sổ khác.",
     "raceBad": "Không thể tham gia cuộc đua. Hãy tải lại game và thử lại.",
-    "raceUpdate": "LibreCorsa vừa được cập nhật. Hãy tải lại trang để tham gia cuộc đua.",
-    "versionMismatch": "Phòng này đang chạy phiên bản LibreCorsa khác. Mọi người trong phòng cần tải lại trang.",
+    "raceUpdate": "Outlap đã được cập nhật. Tải lại trang để tham gia cuộc đua.",
+    "versionMismatch": "Phòng này đang chạy phiên bản Outlap khác. Mọi người trong phòng cần tải lại trang.",
     "roomServerUnreachable": "Không thể kết nối tới máy chủ phòng. Hãy kiểm tra kết nối và thử lại, hoặc dùng kết nối thủ công trong mục Nâng cao.",
     "idle": "Tạo phòng và gửi liên kết, hoặc tham gia bằng mã của bạn bè.",
     "openingRoom": "Đang mở phòng {code}…",

@@ -176,7 +176,7 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} manuell",
     "recordDetail": "{boards} – tippen, um Strecken zu sehen",
-    "ogDetail": "Fuhr LibreCorsa auf Physik V1",
+    "ogDetail": "Fuhr Outlap auf Physik V1",
     "bulbDetailNote": "Ideengeber: {note}",
     "bulbDetail": "Idee oder Beitrag der Community",
     "creator": "Entwickler",
@@ -230,7 +230,7 @@
     "eraDetail": "Fährt mit der 2026-Physik, verhält sich also wie ein 2026er-Auto und nicht wie in seiner eigenen Saison.",
     "modBadge": "MOD",
     "mod": "Installierte Mods",
-    "modDetail": "Aus einem Mod-Paket, das du installiert hast, auf einem der Fahrzeugmodelle des Spiels. LibreCorsa hat es nicht geprüft, und seine Runden bleiben außerhalb der Online-Bestenlisten."
+    "modDetail": "Aus einem Mod-Paket, das du installiert hast, auf einem der Fahrzeugmodelle des Spiels. Outlap hat es nicht geprüft. Dieser Fork hat keine Online-Bestenlisten, daher bleiben diese Runden auf deinem Gerät."
   },
   "carClass": {
     "f1": "Formel",
@@ -255,7 +255,7 @@
     "scanDetail": "Automatisch aus einem 3D-Modell der Community konvertiert: Straße, Kerbs, Auslaufzonen und Banden werden aus dem Mesh nachgezeichnet, Details können also von der echten Strecke abweichen.",
     "modBadge": "MOD",
     "mod": "Installierte Mods",
-    "modDetail": "Aus einem Mod-Paket, das du installiert hast. LibreCorsa hat es nicht geprüft, und seine Runden bleiben außerhalb der Online-Bestenlisten."
+    "modDetail": "Aus einem Mod-Paket, das du installiert hast. Outlap hat es nicht geprüft. Dieser Fork hat keine Online-Bestenlisten, daher bleiben diese Runden auf deinem Gerät."
   },
   "circuitType": {
     "permanent": "Permanent",
@@ -801,8 +801,8 @@
     "raceStarted": "Das Rennen hat ohne dich begonnen. Tritt dem nächsten bei.",
     "raceTaken": "Du bist bereits in einem anderen Fenster in diesem Rennen.",
     "raceBad": "Beitritt zum Rennen fehlgeschlagen. Lade das Spiel neu und versuche es erneut.",
-    "raceUpdate": "LibreCorsa wurde aktualisiert. Lade die Seite neu, um dem Rennen beizutreten.",
-    "versionMismatch": "Dieser Raum läuft mit einer anderen Version von LibreCorsa. Alle darin müssen die Seite neu laden.",
+    "raceUpdate": "Outlap wurde aktualisiert. Lade die Seite neu, um dem Rennen beizutreten.",
+    "versionMismatch": "Dieser Raum läuft mit einer anderen Version von Outlap. Alle darin müssen die Seite neu laden.",
     "roomServerUnreachable": "Der Raumserver ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut, oder nutze unter Erweitert eine manuelle Verbindung.",
     "idle": "Hoste einen Raum und sende den Link, oder tritt mit dem Code eines Freundes bei.",
     "openingRoom": "Raum {code} wird geöffnet…",

@@ -23,7 +23,7 @@
     "unread": "(aggiornamenti non letti)",
     "sections": "Sezioni",
     "skip": "Vai al contenuto",
-    "heading": "LibreCorsa: simulatore di corse open source e gratuito nel browser",
+    "heading": "Outlap: fork non ufficiale di LibreCorsa, nel browser",
     "drive": "Guida",
     "prompts": {
       "move": "Muovi",
@@ -60,8 +60,8 @@
     },
     "donateTile": {
       "title": "Dona",
-      "hint": "Per tenere LibreCorsa gratuito e i server accesi",
-      "label": "Dona: sostieni LibreCorsa e i modder che hanno creato circuiti e auto"
+      "hint": "Sostieni il progetto originale LibreCorsa",
+      "label": "Dona: sostieni il progetto originale LibreCorsa e i modder che hanno creato i suoi circuiti e le sue auto"
     },
     "whatsNew": {
       "intro": "Note di rilascio e ultimi aggiornamenti.",
@@ -115,7 +115,7 @@
     "about": {
       "lead": "Simulatore di corse gratuito e open source nel browser.",
       "addMod": "Aggiungi la tua mod",
-      "addModText": "Hai creato una mod di un’auto o di una pista e vuoi vederla in LibreCorsa? Scrivimi a <mail>{email}</mail> con un link. Ogni modder è citato per nome nel gioco.",
+      "addModText": "Questo fork non ufficiale non accetta nuove proposte per il catalogo ufficiale. Il progetto a monte è su librecorsa.org. Il codice sorgente di questo fork è su GitHub.",
       "modders": "I modder",
       "moddersText": "I circuiti e le auto sono opera loro, usati con il loro permesso. Se ne apprezzi uno, puoi ringraziare direttamente chi l’ha creato.",
       "contributors": "Contributori al codice",

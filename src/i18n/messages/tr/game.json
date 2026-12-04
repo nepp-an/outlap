@@ -176,7 +176,7 @@
     "recordCar": "{car} ×{count}",
     "recordManual": "+{count} elle",
     "recordDetail": "{boards}: pistleri görmek için dokun",
-    "ogDetail": "LibreCorsa’yı Fizik V1 ile sürdü",
+    "ogDetail": "Fizik V1'de Outlap sürdü",
     "bulbDetailNote": "Fikir Veren: {note}",
     "bulbDetail": "Fikir veya topluluk katkısı",
     "creator": "Yapımcı",
@@ -230,7 +230,7 @@
     "eraDetail": "2026 fiziğiyle sürülür; kendi sezonundaki gibi değil 2026 aracı gibi tepki verir.",
     "modBadge": "MOD",
     "mod": "Yüklü modlar",
-    "modDetail": "Yüklediğin bir mod paketinden gelir ve oyunun araç modellerinden birini kullanır. LibreCorsa bunu denetlemedi; turları çevrimiçi tur tablolarına girmez."
+    "modDetail": "Yüklediğin bir mod paketinden, oyunun araç modellerinden birinin üzerinde. Outlap bunu denetlemedi. Bu fork'un çevrimiçi sıralaması yok, bu turlar cihazında kalır."
   },
   "carClass": {
     "f1": "Formula Açık Tekerlekli",
@@ -255,7 +255,7 @@
     "scanDetail": "Topluluk yapımı 3B modelden otomatik dönüştürüldü: yol, kerbler, kaçış alanları ve bariyerler modelden çıkarıldığı için gerçek pistten farklılıklar olabilir.",
     "modBadge": "MOD",
     "mod": "Yüklü modlar",
-    "modDetail": "Yüklediğin bir mod paketinden gelir. LibreCorsa bunu denetlemedi; turları çevrimiçi tur tablolarına girmez."
+    "modDetail": "Yüklediğin bir mod paketinden. Outlap bunu denetlemedi. Bu fork'un çevrimiçi sıralaması yok, bu turlar cihazında kalır."
   },
   "circuitType": {
     "permanent": "Kalıcı",
@@ -801,8 +801,8 @@
     "raceStarted": "Bu yarış sensiz başladı. Bir sonrakine katıl.",
     "raceTaken": "Bu yarışta zaten başka bir pencerede yer alıyorsun.",
     "raceBad": "Yarışa katılınamadı. Oyunu yenileyip tekrar dene.",
-    "raceUpdate": "LibreCorsa güncellendi. Yarışa katılmak için sayfayı yenile.",
-    "versionMismatch": "Bu oda LibreCorsa’nın farklı bir sürümünü çalıştırıyor. Odadaki herkesin sayfayı yenilemesi gerekiyor.",
+    "raceUpdate": "Outlap güncellendi. Yarışa katılmak için sayfayı yenile.",
+    "versionMismatch": "Bu oda Outlap'in başka bir sürümünü çalıştırıyor. İçindeki herkesin sayfayı yenilemesi gerekir.",
     "roomServerUnreachable": "Oda sunucusuna ulaşılamadı. Bağlantını kontrol edip tekrar dene veya Gelişmiş altından manuel bağlantı kullan.",
     "idle": "Bir oda kurup bağlantıyı gönder ya da arkadaşının koduyla katıl.",
     "openingRoom": "{code} odası açılıyor…",
