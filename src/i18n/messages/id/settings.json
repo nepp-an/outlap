@@ -751,11 +751,11 @@
   },
   "account": {
     "checking": "Memeriksa akunmu",
-    "unavailable": "Akun sedang tidak tersedia. Coba lagi nanti.",
+    "unavailable": "Outlap tidak menyediakan akun di host ini. Masuk resmi LibreCorsa ada di librecorsa.org/account.",
     "deleted": "Akun sudah dihapus.",
     "deletedLaps": "Akun beserta lap-nya sudah dihapus.",
     "page": {
-      "intro": "Akun bersifat opsional. Akun menyimpan nama pembalap dan simpananmu di semua perangkat, tanpa mengumpulkan email. Masuk di sini untuk melihat isi akunmu, atau untuk menghapusnya.",
+      "intro": "Host Outlap ini tidak menyediakan akun pemain. Nama pembalap dan lap Anda tetap di peramban ini. Akun resmi LibreCorsa ada di librecorsa.org/account.",
       "privacy": "Data yang disimpan akun ada di <link>halaman privasi</link>."
     },
     "signedOut": {

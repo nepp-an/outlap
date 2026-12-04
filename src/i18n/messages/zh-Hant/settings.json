@@ -751,11 +751,11 @@
   },
   "account": {
     "checking": "正在檢查你的帳號",
-    "unavailable": "帳號功能目前無法使用，請稍後再試。",
+    "unavailable": "本站的 Outlap 不提供帳號。官方 LibreCorsa 登入請到 librecorsa.org/account。",
     "deleted": "帳號已刪除。",
     "deletedLaps": "帳號及其單圈已刪除。",
     "page": {
-      "intro": "帳號為選用功能。帳號會在每部裝置上保留你的車手名稱與存檔，且不會收集電子郵件。在此登入即可查看帳號內容，或刪除帳號。",
+      "intro": "本 Outlap 站不提供玩家帳號。車手名稱與圈速會留在這個瀏覽器中。官方 LibreCorsa 帳號請到 librecorsa.org/account。",
       "privacy": "帳號儲存的內容請見<link>隱私權頁面</link>。"
     },
     "signedOut": {

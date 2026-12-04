@@ -18,14 +18,14 @@ import { DOCS_CONTROLS_URL, SITE_NAME } from "@/lib/site";
 const GROUPS = CAR_CLASSES.map((k) => ({ k, cars: CARS.filter((c) => c.classId === k.id).sort((a, b) => b.year - a.year) })).filter(
   (g) => g.cars.length > 0,
 );
-const DESCRIPTION = `All ${CARS.length} cars in ${SITE_NAME}, the free racing sim that runs in your browser: ${GROUPS.map((g) => g.k.title).join(", ")}, with who made each model.`;
+const DESCRIPTION = "The LC25 and LC26 prototypes in Outlap, a free browser racing game. Drive both cars in your browser: no install, no account, no ads.";
 
 export const metadata: Metadata = {
-  title: "Cars",
+  title: { absolute: `LC25 and LC26 Prototypes | ${SITE_NAME}` },
   description: DESCRIPTION,
   alternates: { canonical: "/cars" },
-  openGraph: { type: "website", url: "/cars", siteName: SITE_NAME, title: `Cars | ${SITE_NAME}`, description: DESCRIPTION, locale: "en_US" },
-  twitter: { card: "summary_large_image", title: `Cars | ${SITE_NAME}`, description: DESCRIPTION },
+  openGraph: { type: "website", url: "/cars", siteName: SITE_NAME, title: `LC25 and LC26 Prototypes | ${SITE_NAME}`, description: DESCRIPTION, locale: "en_US" },
+  twitter: { card: "summary_large_image", title: `LC25 and LC26 Prototypes | ${SITE_NAME}`, description: DESCRIPTION },
 };
 
 /** The car's picture, or null when this copy has none (the repository's own cars keep theirs in git; hosted cars' come from the asset bucket) */
@@ -39,10 +39,10 @@ export default function CarsPage() {
   const grade = homeQualityText().cars;
   return (
     <SitePage>
-      <SiteIntro title={`Every car in ${SITE_NAME}`}>
+      <SiteIntro title="LC25 and LC26 prototypes">
         <p className={LEAD}>
-          {CARS.length} cars in {GROUPS.length} classes, all free to drive in your browser with a keyboard, controller, touch
-          screen or wheel. Each one says whose 3D model it is and whether its physics are its own.
+          Outlap ships two prototype cars you can drive in your browser: the LC25 and the LC26. Both are free, with a
+          keyboard, controller, touch screen or wheel, and each one says whose 3D model it is.
         </p>
         <p className={READ}>
           {GROUPS.map((g, i) => (
@@ -97,8 +97,12 @@ export default function CarsPage() {
 
       <SiteSection id="more" title="More">
         <p className={READ}>
+          <Link href="/play" className={TEXT_LINK}>
+            Play this browser racing game
+          </Link>
+          {" · "}
           <Link href="/circuits" className={TEXT_LINK}>
-            Every circuit
+            RISE Motordrome circuits
           </Link>
           {" · "}
           <a href={DOCS_CONTROLS_URL} className={TEXT_LINK}>

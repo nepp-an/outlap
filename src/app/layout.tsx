@@ -50,15 +50,16 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "sim racing",
-    "racing simulator",
     "browser racing game",
+    "free browser racing game",
     "free racing game",
     "open source racing game",
-    "motorsport simulator",
-    "formula car",
-    "GT3",
-    "force feedback",
+    "sim racing",
+    "racing simulator",
+    "no install racing game",
+    "LC25",
+    "LC26",
+    "RISE Motordrome",
     "WebGL",
   ],
   authors: [{ name: "Alp Yalay (KhazP)", url: "https://github.com/KhazP" }, { name: "Outlap maintainers", url: "https://github.com/nepp-an/outlap" }],
@@ -90,6 +91,8 @@ export const metadata: Metadata = {
       { url: withBasePath("/favicon.ico"), sizes: "16x16 32x32 48x48" },
       { url: withBasePath("/branding/favicon-32.png"), sizes: "32x32", type: "image/png" },
       { url: withBasePath("/branding/favicon-16.png"), sizes: "16x16", type: "image/png" },
+      { url: withBasePath("/branding/icon-192.png"), sizes: "192x192", type: "image/png" },
+      { url: withBasePath("/branding/icon-512.png"), sizes: "512x512", type: "image/png" },
       { url: withBasePath("/branding/outlap-mark.svg"), type: "image/svg+xml" },
     ],
     apple: [{ url: withBasePath("/branding/apple-touch-icon.png"), sizes: "180x180" }],
@@ -105,14 +108,20 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-// schema.org description for search results: the site (its name in results), the game and who makes them, linked by
-// id. Naming this site and my accounts here is what tells search engines which LibreCorsa site is the game's own
-const AUTHOR = {
+// schema.org for search results: this fork (name, free browser game) and that it is based on LibreCorsa, not the same entity as the official site
+const ORIGINAL_AUTHOR = {
   "@type": "Person",
-  "@id": `${SITE_URL}/#author`,
+  "@id": `${SITE_URL}/#original-author`,
   name: "Alp Yalay",
   alternateName: "KhazP",
   url: "https://github.com/KhazP",
+};
+const PUBLISHER = {
+  "@type": "Organization",
+  "@id": `${SITE_URL}/#publisher`,
+  name: SITE_NAME,
+  url: `${SITE_URL}/`,
+  sameAs: [REPO_URL],
 };
 const WEBSITE = {
   "@type": "WebSite",
@@ -121,7 +130,7 @@ const WEBSITE = {
   url: `${SITE_URL}/`,
   description: SITE_DESCRIPTION,
   inLanguage: "en",
-  publisher: { "@id": AUTHOR["@id"] },
+  publisher: { "@id": PUBLISHER["@id"] },
   about: { "@id": `${SITE_URL}/#game` },
 };
 const GAME = {
@@ -140,11 +149,12 @@ const GAME = {
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   license: "https://www.gnu.org/licenses/agpl-3.0.html",
   codeRepository: REPO_URL,
-  sameAs: [REPO_URL, UPSTREAM_REPO_URL, UPSTREAM_URL],
-  author: { "@id": AUTHOR["@id"] },
-  publisher: { "@id": AUTHOR["@id"] },
+  isBasedOn: [UPSTREAM_URL, UPSTREAM_REPO_URL],
+  sameAs: [REPO_URL],
+  author: [{ "@id": ORIGINAL_AUTHOR["@id"] }, { "@type": "Organization", name: "Outlap maintainers", url: REPO_URL }],
+  publisher: { "@id": PUBLISHER["@id"] },
 };
-const jsonLd = { "@context": "https://schema.org", "@graph": [WEBSITE, GAME, AUTHOR] };
+const jsonLd = { "@context": "https://schema.org", "@graph": [WEBSITE, GAME, ORIGINAL_AUTHOR, PUBLISHER] };
 
 export default function RootLayout({
   children,

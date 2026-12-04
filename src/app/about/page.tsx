@@ -62,6 +62,74 @@ export default function AboutPage() {
         </dl>
       </SiteSection>
 
+
+      <SiteSection id="faq" title="Frequently asked questions">
+        <dl className="m-0 flex max-w-[68ch] flex-col">
+          <div className="border-t border-lc-line py-3.5">
+            <dt className="lc-h3 m-0 text-[18px] text-lc-chalk">What is Outlap?</dt>
+            <dd className={`${READ} mt-2`}>
+              Outlap is a free, open-source browser racing game. It is an unofficial, non-commercial fork of{" "}
+              <a href={UPSTREAM_URL} className={TEXT_LINK}>
+                LibreCorsa
+              </a>{" "}
+              by Alp Yalay. You can{" "}
+              <Link href="/play" className={TEXT_LINK}>
+                play Outlap in your browser
+              </Link>{" "}
+              with no install.
+            </dd>
+          </div>
+          <div className="border-t border-lc-line py-3.5">
+            <dt className="lc-h3 m-0 text-[18px] text-lc-chalk">Is it free?</dt>
+            <dd className={`${READ} mt-2`}>
+              Yes. Outlap is free, with no account, no ads and no paid unlocks. Corresponding source is on{" "}
+              <a href={REPO_URL} className={TEXT_LINK}>
+                GitHub
+              </a>
+              .
+            </dd>
+          </div>
+          <div className="border-t border-lc-line py-3.5">
+            <dt className="lc-h3 m-0 text-[18px] text-lc-chalk">Do I need to install anything?</dt>
+            <dd className={`${READ} mt-2`}>
+              No. Open{" "}
+              <Link href="/play" className={TEXT_LINK}>
+                the Play page
+              </Link>{" "}
+              in a modern browser on a computer, phone or tablet.
+            </dd>
+          </div>
+          <div className="border-t border-lc-line py-3.5">
+            <dt className="lc-h3 m-0 text-[18px] text-lc-chalk">What cars and tracks are included?</dt>
+            <dd className={`${READ} mt-2`}>
+              This build includes the{" "}
+              <Link href="/cars" className={TEXT_LINK}>
+                LC25 and LC26 prototypes
+              </Link>{" "}
+              and{" "}
+              <Link href="/circuits" className={TEXT_LINK}>
+                RISE Motordrome
+              </Link>{" "}
+              (full and short layouts). It does not mirror the wider catalogue on the official LibreCorsa site.
+            </dd>
+          </div>
+          <div className="border-t border-lc-line py-3.5">
+            <dt className="lc-h3 m-0 text-[18px] text-lc-chalk">Is this the official LibreCorsa site?</dt>
+            <dd className={`${READ} mt-2`}>
+              No. This is an unofficial fork. The official project is at{" "}
+              <a href={UPSTREAM_URL} className={TEXT_LINK}>
+                librecorsa.org
+              </a>
+              . More about this copy is on the{" "}
+              <Link href="/about" className={TEXT_LINK}>
+                About Outlap
+              </Link>{" "}
+              page.
+            </dd>
+          </div>
+        </dl>
+      </SiteSection>
+
       <SiteSection id="source" title="Source and licence">
         <p className={READ}>
           Corresponding source for this modified version is published under GNU Affero GPL v3 or later at{" "}

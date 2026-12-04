@@ -2,9 +2,17 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://outlap-1nd.pages.dev").replace(/\/+$/, "");
 
 export const SITE_NAME = "Outlap";
-export const SITE_TITLE = "Outlap: free open-source racing simulator in your browser";
+export const SITE_TITLE = "Outlap: Free Browser Racing Game (Open-Source Sim)";
 export const SITE_DESCRIPTION =
-  "An unofficial, non-commercial fork of LibreCorsa. Free, open-source sim racing in your browser: 500 Hz physics, the LC25 and LC26 prototypes, and RISE Motordrome. Nothing to install.";
+  "Play Outlap in your browser: a free, open-source racing game with 500 Hz physics. This unofficial, non-commercial fork of LibreCorsa ships the LC25 and LC26 prototypes and RISE Motordrome. No account, no install, no ads.";
+
+/** Pages this host does not offer as public services (accounts, stats, admin, UI kit) */
+export const NOINDEX_ROBOTS = {
+  index: false,
+  follow: false,
+  nocache: true,
+  googleBot: { index: false, follow: false, nocache: true },
+} as const;
 export const REPO_URL = "https://github.com/nepp-an/outlap";
 /** Upstream project this fork is based on */
 export const UPSTREAM_NAME = "LibreCorsa";

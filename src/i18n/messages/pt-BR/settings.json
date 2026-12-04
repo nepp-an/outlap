@@ -751,11 +751,11 @@
   },
   "account": {
     "checking": "Verificando sua conta",
-    "unavailable": "As contas não estão disponíveis agora. Tente de novo mais tarde.",
+    "unavailable": "O Outlap não oferece contas neste host. O login oficial do LibreCorsa está em librecorsa.org/account.",
     "deleted": "A conta foi excluída.",
     "deletedLaps": "A conta e as voltas dela foram excluídas.",
     "page": {
-      "intro": "As contas são opcionais. Uma conta guarda os nomes de piloto e o save em todos os seus dispositivos, e nenhum e-mail é coletado. Entre aqui para ver o que a sua conta guarda, ou para excluí-la.",
+      "intro": "Este host do Outlap não oferece contas de jogador. Seus nomes de piloto e voltas ficam neste navegador. Contas oficiais do LibreCorsa estão em librecorsa.org/account.",
       "privacy": "O que uma conta guarda está na <link>página de privacidade</link>."
     },
     "signedOut": {

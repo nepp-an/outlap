@@ -7,7 +7,7 @@ import { supportModders, worksLine, type ModderRole, type SupportModder } from "
 
 // Where the title menu's and the home page's Donate lead: a note from me with my tip link, then the modders
 // whose circuits and cars the game is built on, each with their own donation link
-const DESCRIPTION = "Support LibreCorsa and the modders who made its circuits and cars.";
+const DESCRIPTION = "Support the original LibreCorsa project and the modders who made its circuits and cars. This Outlap fork is non-commercial and unlocks nothing.";
 
 export const metadata: Metadata = {
   title: "Support",

@@ -180,6 +180,9 @@ export default function PressPage() {
       </SiteIntro>
 
       <SiteSection id="coverage" title="Coverage">
+        <p className={READ}>
+          The articles below were written about the original LibreCorsa project, not this Outlap fork.
+        </p>
         {articles.length ? (
           <CoverageList items={articles} />
         ) : (

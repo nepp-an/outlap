@@ -751,11 +751,11 @@
   },
   "account": {
     "checking": "Checking your account",
-    "unavailable": "Accounts are not available right now. Try again later.",
+    "unavailable": "Outlap does not offer accounts on this host. Official LibreCorsa sign-in is at librecorsa.org/account.",
     "deleted": "The account is deleted.",
     "deletedLaps": "The account and its laps are deleted.",
     "page": {
-      "intro": "Accounts are optional. An account keeps your driver names and save on every device, and no email is collected. Sign in here to see what your account holds, or to delete it.",
+      "intro": "This Outlap host does not offer player accounts. Your driver names and laps stay in this browser. Official LibreCorsa accounts are at librecorsa.org/account.",
       "privacy": "What an account stores is on the <link>privacy page</link>."
     },
     "signedOut": {

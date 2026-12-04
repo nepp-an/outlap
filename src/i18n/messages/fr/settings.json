@@ -751,11 +751,11 @@
   },
   "account": {
     "checking": "Vérification de votre compte",
-    "unavailable": "Les comptes ne sont pas disponibles pour le moment. Réessayez plus tard.",
+    "unavailable": "Outlap ne propose pas de comptes sur cet hébergement. La connexion officielle LibreCorsa est sur librecorsa.org/account.",
     "deleted": "Le compte est supprimé.",
     "deletedLaps": "Le compte et ses tours sont supprimés.",
     "page": {
-      "intro": "Les comptes sont facultatifs. Un compte conserve vos noms de pilote et votre sauvegarde sur chaque appareil, et aucune adresse e-mail n’est collectée. Connectez-vous ici pour voir ce que contient votre compte ou pour le supprimer.",
+      "intro": "Cet hébergement Outlap ne propose pas de comptes joueurs. Vos noms de pilote et vos tours restent dans ce navigateur. Les comptes officiels LibreCorsa sont sur librecorsa.org/account.",
       "privacy": "Ce que stocke un compte figure sur la <link>page de confidentialité</link>."
     },
     "signedOut": {

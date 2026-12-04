@@ -5,7 +5,7 @@ import { LEAD, READ, SiteIntro, SitePage, SiteSection, TEXT_LINK } from "@/compo
 import { withBasePath } from "@/lib/base-path";
 import { homeQualityText } from "@/lib/home/quality";
 import { trackModelSource } from "@/lib/model-source";
-import { DOCS_FAQ_URL, SITE_NAME } from "@/lib/site";
+import { SITE_NAME } from "@/lib/site";
 import { CIRCUIT_TYPE_LABELS, CIRCUIT_VENUES, circuitType, type CircuitVenue } from "@/lib/track-registry";
 
 // Every listed circuit and layout as a page that reads without any script, for search engines and anyone without the
@@ -15,15 +15,14 @@ import { CIRCUIT_TYPE_LABELS, CIRCUIT_VENUES, circuitType, type CircuitVenue } f
 const isHillClimb = (v: CircuitVenue) => v.layouts.every((t) => circuitType(t) === "hillclimb");
 const CIRCUITS = CIRCUIT_VENUES.filter((v) => !isHillClimb(v));
 const HILL_CLIMBS = CIRCUIT_VENUES.filter(isHillClimb);
-const LAYOUTS = CIRCUITS.reduce((n, v) => n + v.layouts.length, 0);
-const DESCRIPTION = `All ${CIRCUITS.length} circuits (${LAYOUTS} layouts) and ${HILL_CLIMBS.length} hill climbs in ${SITE_NAME}, the free racing sim that runs in your browser, with lengths, turns and who made each one.`;
+const DESCRIPTION = "RISE Motordrome in Outlap, a free browser racing game: the full Grand Prix layout and the short layout, by Alp Yalay (LibreCorsa). Drive both in your browser.";
 
 export const metadata: Metadata = {
-  title: "Circuits",
+  title: { absolute: `RISE Motordrome (Full and Short) | ${SITE_NAME}` },
   description: DESCRIPTION,
   alternates: { canonical: "/circuits" },
-  openGraph: { type: "website", url: "/circuits", siteName: SITE_NAME, title: `Circuits | ${SITE_NAME}`, description: DESCRIPTION, locale: "en_US" },
-  twitter: { card: "summary_large_image", title: `Circuits | ${SITE_NAME}`, description: DESCRIPTION },
+  openGraph: { type: "website", url: "/circuits", siteName: SITE_NAME, title: `RISE Motordrome (Full and Short) | ${SITE_NAME}`, description: DESCRIPTION, locale: "en_US" },
+  twitter: { card: "summary_large_image", title: `RISE Motordrome (Full and Short) | ${SITE_NAME}`, description: DESCRIPTION },
 };
 
 const km = (m: number) => `${(m / 1000).toFixed(2)} km`;
@@ -95,19 +94,10 @@ function Venue({ v }: { v: CircuitVenue }) {
 export default function CircuitsPage() {
   return (
     <SitePage>
-      <SiteIntro title={`Every circuit in ${SITE_NAME}`}>
+      <SiteIntro title="RISE Motordrome (full and short)">
         <p className={LEAD}>
-          {CIRCUITS.length} circuits with {LAYOUTS} layouts, and {HILL_CLIMBS.length} hill climbs, all free to drive in your
-          browser. Each one lists its layouts and who made it.
-        </p>
-        <p className={READ}>
-          <a href="#circuits" className={TEXT_LINK}>
-            Circuits
-          </a>
-          {" · "}
-          <a href="#hill-climbs" className={TEXT_LINK}>
-            Hill climbs
-          </a>
+          This fork includes RISE Motordrome by Alp Yalay (LibreCorsa): the full Grand Prix layout and the short layout,
+          both free to drive in your browser. Each layout lists its length, turns and who made it.
         </p>
       </SiteIntro>
 
@@ -132,15 +122,15 @@ export default function CircuitsPage() {
 
       <SiteSection id="more" title="More">
         <p className={READ}>
-          <Link href="/cars" className={TEXT_LINK}>
-            Every car
+          <Link href="/play" className={TEXT_LINK}>
+            Play this browser racing game
           </Link>
           {" · "}
-          <a href={DOCS_FAQ_URL} className={TEXT_LINK}>
-            FAQ
-          </a>
+          <Link href="/cars" className={TEXT_LINK}>
+            LC25 and LC26 prototypes
+          </Link>
           {" · "}
-          <Link href="/about" className={TEXT_LINK}>
+          <Link href="/about#faq" className={TEXT_LINK}>
             About {SITE_NAME}
           </Link>
         </p>

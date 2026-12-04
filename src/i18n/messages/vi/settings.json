@@ -751,11 +751,11 @@
   },
   "account": {
     "checking": "Đang kiểm tra tài khoản của bạn",
-    "unavailable": "Tài khoản hiện chưa khả dụng. Hãy thử lại sau.",
+    "unavailable": "Outlap không cung cấp tài khoản trên máy chủ này. Đăng nhập LibreCorsa chính thức ở librecorsa.org/account.",
     "deleted": "Tài khoản đã bị xóa.",
     "deletedLaps": "Tài khoản và các vòng của nó đã bị xóa.",
     "page": {
-      "intro": "Tài khoản là tùy chọn. Tài khoản giữ tên tay đua và bản lưu của bạn trên mọi thiết bị, và không thu thập email. Hãy đăng nhập tại đây để xem tài khoản đang lưu những gì, hoặc để xóa tài khoản.",
+      "intro": "Máy chủ Outlap này không cung cấp tài khoản người chơi. Tên tay đua và vòng đua của bạn được lưu trong trình duyệt này. Tài khoản LibreCorsa chính thức ở librecorsa.org/account.",
       "privacy": "Nội dung tài khoản lưu trữ có trong <link>trang quyền riêng tư</link>."
     },
     "signedOut": {

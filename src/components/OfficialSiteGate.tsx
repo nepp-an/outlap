@@ -19,9 +19,9 @@ const where = (): Where => (inForeignEmbed() ? "embedded" : "own");
 const notYet = (): Where => "pending";
 
 /**
- * The game, unless another site holds it in a frame: then a card sends the player to librecorsa.org instead, before
- * any of the game loads (src/lib/embed.ts says why). The game draws nothing in the static page either, so waiting for
- * the browser's answer costs no first paint.
+ * The game, unless another site holds it in a frame: then a card opens this same Outlap page (SITE_URL) in a new tab,
+ * before any of the game loads (src/lib/embed.ts says why). It does not send the player to the official LibreCorsa
+ * site. The game draws nothing in the static page either, so waiting for the browser's answer costs no first paint.
  */
 export function OfficialSiteGate({ children }: { children: React.ReactNode }) {
   const state = useSyncExternalStore(subscribe, where, notYet);
@@ -32,7 +32,7 @@ export function OfficialSiteGate({ children }: { children: React.ReactNode }) {
 
 const EmbeddedNotice: React.FC = () => {
   const t = useTranslations("menu.embedded");
-  // The same page, circuit and invite on librecorsa.org. A new tab: the framing page can't be left from inside it
+  // The same path on this host (SITE_URL). A new tab: the framing page can't be left from inside it
   const href = `${SITE_URL}${location.pathname}${location.search}${location.hash}`;
   return (
     <div className="relative h-dvh w-screen overflow-hidden bg-lc-void text-lc-chalk">

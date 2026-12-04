@@ -85,21 +85,35 @@ interface TemplateAssets {
 }
 
 const templatePromises = new Map<string, Promise<THREE.Group | null>>();
+/** Every loading-screen task that is waiting on a given model URL (player and opponents often share one GLB) */
+const templateTasks = new Map<string, Set<AssetTaskId>>();
 // Kept out of userData: Object3D.clone() JSON-serialises userData, which would encode every texture per car
 const templateAssets = new WeakMap<THREE.Object3D, TemplateAssets>();
 /** Shared merged static BODY BufferGeometries per template so every opponent reuses one GPU buffer & one LOD1 build */
 const opponentMergedCache = new WeakMap<THREE.Object3D, Map<string, THREE.BufferGeometry>>();
 
+function tasksFor(modelUrl: string): Set<AssetTaskId> {
+  let set = templateTasks.get(modelUrl);
+  if (!set) templateTasks.set(modelUrl, (set = new Set()));
+  return set;
+}
+
 /** `task`: the loading-screen task its download counts toward (the player's car, or the opponents' when it differs) */
 export function loadLc26Template(modelUrl: string = LC26_MODEL_URL, task: AssetTaskId = "car"): Promise<THREE.Group | null> {
+  const waiting = tasksFor(modelUrl);
+  if (!waiting.has(task)) {
+    waiting.add(task);
+    assetProgress.begin(task);
+  }
   let promise = templatePromises.get(modelUrl);
   if (!promise) {
     promise = (async () => {
       if (typeof window === "undefined") return null;
       const url = withBasePath(modelUrl);
-      assetProgress.begin(task);
       try {
-        const gltf = await createGltfLoader().loadAsync(url, (event) => assetProgress.progress(task, event));
+        const gltf = await createGltfLoader().loadAsync(url, (event) => {
+          for (const id of tasksFor(modelUrl)) assetProgress.progress(id, event);
+        });
         const scene = gltf.scene;
         // Per-compound tyre maps are stored as extra textures (index list in the root node extras)
         const tyreIdx = ((scene.getObjectByName("LC26") ?? scene.getObjectByName("VF26"))?.userData /* keep-old-id */?.tyreMaps ?? {}) as Record<string, number>;
@@ -127,17 +141,22 @@ export function loadLc26Template(modelUrl: string = LC26_MODEL_URL, task: AssetT
           }
         });
         scene.updateMatrixWorld(true);
-        assetProgress.done(task);
+        for (const id of tasksFor(modelUrl)) assetProgress.done(id);
         return scene;
       } catch (err) {
         console.warn("LC26 model not loaded, using the procedural car", err);
-        assetProgress.fail(task);
+        for (const id of tasksFor(modelUrl)) assetProgress.fail(id);
         return null;
       }
     })();
     templatePromises.set(modelUrl, promise);
   }
-  return promise;
+  // A later caller (opponents reusing the player's GLB, or a cached template) still has to settle its own task
+  return promise.then((scene) => {
+    if (scene) assetProgress.done(task);
+    else assetProgress.fail(task);
+    return scene;
+  });
 }
 
 const WHEELS = WHEEL_NODES;

@@ -40,7 +40,7 @@ import { CarHeadlights, type HeadlightBeam } from '@/lib/render/car-headlights';
 import { makeWetLamp, type WetLamp } from '@/lib/render/wet-road-lamps';
 import { TyreSpray } from '@/lib/render/tyre-spray';
 import { disposeTree } from '@/lib/render/dispose-tree';
-import { LIVERIES, liveryForDriverCode, resolveLivery } from '@/lib/track-data';
+import { LIVERIES, defaultLivery, liveryForDriverCode, resolveLivery } from '@/lib/track-data';
 import { CarTelemetry, LiveryConfig, type VehicleModelId } from '@/types/f1';
 import type { SimulatorWheel as SimWheelState } from './simulator-car';
 import { GHOST_OPACITY, ghostFade } from './ghost-align';
@@ -896,7 +896,7 @@ export class SimVisualFxManager {
             livery: this.mapDriverToLivery(code),
             skin: opponentSkin(vehicle, code),
           })),
-          { ghost: true, livery: LIVERIES[0], skin: null },
+          { ghost: true, livery: defaultLivery(), skin: null },
         ];
         for (const { ghost, livery, skin } of builds) {
           const rig = buildOpponentRig(vehicle, livery, skin);

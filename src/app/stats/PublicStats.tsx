@@ -157,11 +157,12 @@ export function PublicStats() {
     <SitePage wide className="motion-safe:scroll-smooth">
       <SiteIntro title="Stats">
         <p className={LEAD}>
-          Public driving, lap board and open race numbers from librecorsa.org. Counted from anonymous daily totals with no
-          player tracking, updated hourly.{" "}
-          <Link href="/privacy#online" className={TEXT_LINK}>
-            How they’re counted
-          </Link>
+          This Outlap host does not run public online stats, lap boards or open-race counters. Official LibreCorsa
+          service stats, if you need them, are on{" "}
+          <a href="https://librecorsa.org/stats" className={TEXT_LINK}>
+            librecorsa.org
+          </a>
+          .
         </p>
         <nav aria-label="Parts of the page" className="-mx-2 flex flex-wrap">
           {sections.map((s) => (
@@ -183,7 +184,7 @@ export function PublicStats() {
           <p className={NOTE}>
             {hasOnline
               ? "The stats can’t be read right now. Try again in a moment."
-              : "This copy of LibreCorsa has no online side, so there are no numbers to show."}
+              : "This Outlap host does not run online stats, so there are no numbers to show."}
           </p>
         </Card>
       ) : (

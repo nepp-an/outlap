@@ -3433,7 +3433,11 @@ export class DriveSession {
       assetProgress.failStalled(ASSET_STALL_MS);
       // A load that never even started (no network request made) is given up on too
       if (performance.now() - loadStartMs > ASSET_STALL_MS) {
-        for (const t of assetProgress.get().tasks) {
+        const list = assetProgress.get().tasks;
+        const carLoading = list.some((t) => t.id === "car" && t.status === "loading");
+        for (const t of list) {
+          // Opponents often reuse the player's LC25/LC26 GLB and stay pending until that download finishes
+          if (t.id === "opponents" && carLoading) continue;
           if (t.id !== "shaders" && t.status === "pending") assetProgress.fail(t.id);
         }
       }

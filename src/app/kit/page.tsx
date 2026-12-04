@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NOINDEX_ROBOTS } from "@/lib/site";
 import { notFound } from "next/navigation";
 import { LibreCorsaLogo } from "@/components/ui/LibreCorsaLogo";
 import { CoreSection } from "./sections/CoreSection";
@@ -7,7 +8,7 @@ import { SymbolsSection } from "./sections/SymbolsSection";
 
 export const metadata: Metadata = {
   title: "UI kit",
-  robots: { index: false, follow: false },
+  robots: NOINDEX_ROBOTS,
 };
 
 const SECTIONS = [

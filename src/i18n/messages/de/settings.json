@@ -751,11 +751,11 @@
   },
   "account": {
     "checking": "Dein Konto wird geprüft",
-    "unavailable": "Konten sind gerade nicht verfügbar. Versuch es später noch einmal.",
+    "unavailable": "Outlap bietet auf diesem Host keine Konten. Die offizielle LibreCorsa-Anmeldung ist unter librecorsa.org/account.",
     "deleted": "Das Konto wurde gelöscht.",
     "deletedLaps": "Das Konto und seine Runden wurden gelöscht.",
     "page": {
-      "intro": "Konten sind optional. Ein Konto bewahrt deine Fahrernamen und deinen Spielstand auf jedem Gerät auf, und es wird keine E-Mail-Adresse erfasst. Melde dich hier an, um zu sehen, was dein Konto enthält, oder um es zu löschen.",
+      "intro": "Dieser Outlap-Host bietet keine Spielerkonten. Fahrernamen und Runden bleiben in diesem Browser. Offizielle LibreCorsa-Konten gibt es unter librecorsa.org/account.",
       "privacy": "Was ein Konto speichert, steht auf der <link>Datenschutzseite</link>."
     },
     "signedOut": {

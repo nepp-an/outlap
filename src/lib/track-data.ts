@@ -1077,6 +1077,13 @@ export function liveryAppliesToCar(livery: LiveryConfig, carId?: string | null):
   return Boolean(livery.visual);
 }
 
+/**
+ * Default player paint: an existing 2026 grid livery with no "LIBRECORSA" title on the body.
+ * The original house livery remains in the picker.
+ */
+export const DEFAULT_LIVERY_ID = "grid26_papaya";
+export const defaultLivery = (): LiveryConfig => LIVERIES.find((l) => l.id === DEFAULT_LIVERY_ID) ?? LIVERIES[0];
+
 /** Every F1 livery available for `carId` (built-in plus local mod atlas liveries fitted to that body) */
 export function liveriesForCar(carId?: string | null): LiveryConfig[] {
   return [...LIVERIES, ...MOD_F1_LIVERIES].filter((l) => liveryAppliesToCar(l, carId));
@@ -1093,9 +1100,9 @@ export function resolveLivery(
     const modHit = MOD_F1_LIVERIES.find((l) => l.id === id && liveryAppliesToCar(l, carId));
     if (modHit) return modHit;
   }
-  const canonical = id ? (LEGACY_LIVERY_ALIASES[id] ?? id) : undefined;
+  const canonical = id ? (LEGACY_LIVERY_ALIASES[id] ?? id) : DEFAULT_LIVERY_ID;
   const builtIn = LIVERIES.find((l) => l.id === canonical && liveryAppliesToCar(l, carId));
-  return builtIn ?? LIVERIES[0];
+  return builtIn ?? defaultLivery();
 }
 
 /**
@@ -1127,7 +1134,7 @@ export function liveryForDriverCode(code: string): LiveryConfig {
   const pool = grid.length > 0 ? grid : LIVERIES;
   let hash = 0;
   for (let i = 0; i < code.length; i++) hash = (hash * 31 + code.charCodeAt(i)) >>> 0;
-  return pool[hash % pool.length] ?? LIVERIES[0];
+  return pool[hash % pool.length] ?? defaultLivery();
 }
 
 function turnsOf(raw: RawTrackJson): TurnMetadata[] {

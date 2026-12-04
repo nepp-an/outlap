@@ -23,7 +23,7 @@
     "unread": "(unread updates)",
     "sections": "Sections",
     "skip": "Skip to content",
-    "heading": "Outlap: unofficial fork of LibreCorsa, in your browser",
+    "heading": "Outlap: free browser racing game",
     "drive": "Drive",
     "prompts": {
       "move": "Move",
@@ -138,7 +138,7 @@
       },
       "racing": {
         "label": "Racing",
-        "text": "Hot laps, races against AI, multiplayer rooms and online lap times"
+        "text": "Hot laps, races against AI, optional friend rooms, and lap times saved in this browser"
       },
       "controls": {
         "label": "Controls",

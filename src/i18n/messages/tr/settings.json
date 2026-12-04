@@ -751,11 +751,11 @@
   },
   "account": {
     "checking": "Hesabın kontrol ediliyor",
-    "unavailable": "Hesaplar şu anda kullanılamıyor. Daha sonra tekrar dene.",
+    "unavailable": "Outlap bu sunucuda hesap sunmaz. Resmi LibreCorsa girişi librecorsa.org/account adresindedir.",
     "deleted": "Hesap silindi.",
     "deletedLaps": "Hesap ve turları silindi.",
     "page": {
-      "intro": "Hesap isteğe bağlıdır. Hesap, pilot adlarını ve kaydını her cihazda tutar ve e-posta toplanmaz. Hesabında neler olduğunu görmek ya da hesabı silmek için buradan giriş yap.",
+      "intro": "Bu Outlap sunucusu oyuncu hesabı sunmaz. Pilot adların ve turların bu tarayıcıda kalır. Resmi LibreCorsa hesapları librecorsa.org/account adresindedir.",
       "privacy": "Hesabın neleri sakladığı <link>gizlilik sayfasında</link>."
     },
     "signedOut": {
