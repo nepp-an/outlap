@@ -266,7 +266,7 @@ export const PRESS_SCREENSHOTS: { file: string; alt: string }[] = [
 ];
 
 /** The press kit download: every screenshot plus the logos (made by `npm run press-kit`) */
-export const PRESS_KIT_ZIP = "/press/librecorsa-press-kit.zip";
+export const PRESS_KIT_ZIP = "/press/outlap-press-kit.zip";
 
 /**
  * RISE Motordrome's own kit: Cycles renders of the Blender model the game's circuit is built from, in public/press/rise/.

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 160" width="760" height="160" role="img" aria-label="Outlap">
+  <title>Outlap</title>
+  <g transform="translate(8,16) scale(1)"><svg x="0" y="0" width="128" height="128" xmlns="http://www.w3.org/2000/svg" viewBox="6 6 116 116" width="128" height="128" role="img" aria-label="Outlap">
+  <title>Outlap</title>
+  <rect x="8" y="8" width="112" height="112" rx="30" fill="#10161F" stroke="#3A4554" stroke-width="3"/>
+  <path d="M36 40 C24 40 16 50 16 64 C16 78 24 88 36 88 L92 88 C104 88 112 78 112 64 C112 50 104 40 92 40 Z M36 54 C32 54 28 58 28 64 C28 70 32 74 36 74 L92 74 C96 74 100 70 100 64 C100 58 96 54 92 54 Z" fill="#E8A317" fill-rule="evenodd"/>
+  <path d="M96 44 L96 84" stroke="#F3EDE3" stroke-width="4" stroke-linecap="round"/>
+</svg></g>
+  <text x="160" y="88" font-family="ui-sans-serif, system-ui, sans-serif" font-size="72" font-style="italic" font-weight="800" letter-spacing="4" fill="#F3EDE3">OUT<tspan fill="#E8A317">LAP</tspan></text>
+  <text x="164" y="124" font-family="ui-monospace, monospace" font-size="16" font-weight="700" letter-spacing="4" fill="#8B93A3">UNOFFICIAL FORK OF LIBRECORSA</text>
+</svg>

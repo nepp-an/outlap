@@ -5,6 +5,7 @@ import { Icon } from "@/components/ui/icons";
 import { LibreCorsaLogo } from "@/components/ui/LibreCorsaLogo";
 import { cx } from "@/components/ui/styles";
 import { withBasePath } from "@/lib/base-path";
+import { REPO_URL, UPSTREAM_REPO_URL, UPSTREAM_URL } from "@/lib/site";
 
 /*
  * The shell of the pages around the game (press and media, privacy, the owner's numbers, not found): the logo home,
@@ -64,7 +65,7 @@ export function SitePage({
         )}
       >
         <header className="flex min-h-13 flex-wrap items-center justify-between gap-4">
-          <Link href="/" aria-label="LibreCorsa home" className="inline-flex items-center rounded-lc-nub no-underline pointer-coarse:min-h-11">
+          <Link href="/" aria-label="Outlap home" className="inline-flex items-center rounded-lc-nub no-underline pointer-coarse:min-h-11">
             <LibreCorsaLogo variant="compact" size="sm" />
           </Link>
           {action}
@@ -72,6 +73,19 @@ export function SitePage({
         <main id="content" tabIndex={-1} className="flex flex-col gap-16 pt-12 outline-none phone:gap-12 phone:pt-8">
           {children}
         </main>
+        <footer className="mt-16 max-w-[68ch] border-t border-lc-line pt-6 text-[13px] leading-[1.6] text-lc-slate">
+          <p className="m-0">
+            Outlap is an unofficial, non-commercial fork of{" "}
+            <a href={UPSTREAM_URL} className={TEXT_LINK}>LibreCorsa</a>
+            {" "}by Alp Yalay. It is not affiliated with Formula 1, the FIA, any team, or any circuit official.{" "}
+            Corresponding source (AGPL-3.0-or-later) is at{" "}
+            <a href={REPO_URL} className={TEXT_LINK}>github.com/nepp-an/outlap</a>
+            . Upstream:{" "}
+            <a href={UPSTREAM_REPO_URL} className={TEXT_LINK}>github.com/librecorsa/librecorsa</a>.
+            RISE Motordrome by Alp Yalay (LibreCorsa),{" "}
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" className={TEXT_LINK}>CC BY-NC-SA 4.0</a>.
+          </p>
+        </footer>
       </div>
     </div>
   );

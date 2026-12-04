@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LEAD, READ, SiteIntro, SitePage, SiteSection, TEXT_LINK } from "@/components/home/SitePage";
-import { CONTACT_EMAIL, REPO_URL, SITE_NAME } from "@/lib/site";
+import { CONTACT_URL, REPO_URL, SITE_NAME, UPSTREAM_URL } from "@/lib/site";
 
 // What the site keeps about the people who play it. Every statement here follows from the code: the browser's own
 // storage, cloudflare/api (boards, races, rooms, usage, accounts), the connection servers in multiplayer-sync.ts and
 // the desktop app's own requests (launcher/update.go, launcher/toolchain.go).
 // Change this page in the same commit as anything that changes what is stored or sent.
-const DESCRIPTION = "What LibreCorsa keeps in your browser, what it sends online and when, and how to have it removed.";
-const UPDATED = "30 November 2026";
+const DESCRIPTION = "What Outlap keeps in your browser, what this fork sends (if anything), and how to have it removed.";
+const UPDATED = "4 December 2026";
 
 export const metadata: Metadata = {
   title: "Privacy",
@@ -26,9 +26,11 @@ export default function PrivacyPage() {
     <SitePage>
       <SiteIntro title="Privacy">
         <p className={LEAD}>
-          LibreCorsa has no ads and no third-party trackers. Accounts are optional, and the only cookies are the ones
-          that sign you in to one. You can play without an account and without giving a name. This page says what the
-          game keeps, what it sends online and when.
+          Outlap has no ads and no third-party trackers. This unofficial fork does not run player accounts, online lap
+          boards, usage telemetry, or a first-party room server. You can play without an account and without giving a
+          name. Lap times and settings stay in your browser. Optional friend rooms may use a public PeerJS broker, which
+          can see participant IP addresses. The official LibreCorsa service at{" "}
+          <a href={UPSTREAM_URL} className={TEXT_LINK}>librecorsa.org</a> has its own privacy policy.
         </p>
         <p className="lc-hint m-0">Last changed {UPDATED}</p>
       </SiteIntro>
@@ -140,7 +142,7 @@ export default function PrivacyPage() {
         <p className={READ}>
           To delete an account, open Settings, then Profile and data, then Account, or sign in at{" "}
           <Link href="/account" className={TEXT_LINK}>
-            librecorsa.org/account
+            the official LibreCorsa account pages
           </Link>
           , and choose Delete. The account, its sign-ins, passkeys, devices and synced save are deleted at once. Its
           driver names and laps stay on the boards, unless you tick “Also remove my laps and race results from the
@@ -220,8 +222,8 @@ export default function PrivacyPage() {
           You can play without a name or an account, switch off posting laps, delete your account, and clear the
           browser’s storage at any time. To see
           what is stored under your driver name, or to have your name, laps and race results deleted, email me at{" "}
-          <a href={`mailto:${CONTACT_EMAIL}`} className={TEXT_LINK}>
-            {CONTACT_EMAIL}
+          <a href={CONTACT_URL} className={TEXT_LINK}>
+            {CONTACT_URL.replace('https://', '')}
           </a>{" "}
           or open an issue on{" "}
           <a href={`${REPO_URL}/issues`} className={TEXT_LINK}>

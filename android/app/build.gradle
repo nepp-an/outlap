@@ -21,11 +21,11 @@ plugins {
 }
 
 def twaManifest = [
-    applicationId: 'org.librecorsa.app',
+    applicationId: 'org.outlap.app',
     hostName: 'librecorsa.org', // The domain being opened in the TWA.
     launchUrl: '/play', // The start path for the TWA. Must be relative to the domain.
-    name: 'LibreCorsa', // The application name.
-    launcherName: 'LibreCorsa', // The name shown on the Android Launcher.
+    name: 'Outlap', // The application name.
+    launcherName: 'Outlap', // The name shown on the Android Launcher.
     themeColor: '#08090D', // The color used for the status bar.
     themeColorDark: '#08090D', // The color used for the dark status bar.
     navigationColor: '#08090D', // The color used for the navigation bar.
@@ -59,7 +59,7 @@ def twaManifest = [
 
 android {
     compileSdkVersion 36
-    namespace "org.librecorsa.app"
+    namespace "org.outlap.app"
     // Optional tag-driven version overrides for CI releases; local builds keep the defaults below.
     def releaseVersionName = System.getenv('LIBRECORSA_ANDROID_VERSION_NAME')
     def releaseVersionCodeRaw = System.getenv('LIBRECORSA_ANDROID_VERSION_CODE')
@@ -75,7 +75,7 @@ android {
         resolvedVersionCode = parsed.toInteger()
     }
     defaultConfig {
-        applicationId "org.librecorsa.app"
+        applicationId "org.outlap.app"
         minSdkVersion 24
         targetSdkVersion 36
         versionCode resolvedVersionCode

@@ -4,13 +4,13 @@ import { LEAD, SiteIntro, SitePage } from "@/components/home/SitePage";
 import { SITE_NAME } from "@/lib/site";
 
 const DESCRIPTION =
-  "Download LibreCorsa for Windows, macOS, Linux and Android. The free, open-source 500 Hz racing simulator as a desktop app that plays offline and takes mods, and a fullscreen Android app.";
+  "Play Outlap in your browser. This unofficial fork does not ship desktop or Android packages.";
 
 const SHARE_IMAGE = {
   url: "/opengraph-image.jpg",
   width: 1200,
   height: 630,
-  alt: "A LibreCorsa open-wheeler on the start-finish straight of the Rwanda International Circuit",
+  alt: "Outlap: unofficial fork of LibreCorsa, free open-source racing sim in your browser",
 };
 
 export const metadata: Metadata = {
@@ -37,10 +37,10 @@ export const metadata: Metadata = {
 export default function DownloadPage() {
   return (
     <SitePage>
-      <SiteIntro title="Download LibreCorsa">
+      <SiteIntro title="Play Outlap">
         <p className={LEAD}>
-          The desktop app plays offline and takes mods. The Android app runs the game full screen. Or skip both and play in
-          your browser.
+          This fork is a web build only: play in your browser. Official LibreCorsa desktop and Android apps are not
+          redistributed here. The page below is kept for reference; prefer the Play now button.
         </p>
       </SiteIntro>
 

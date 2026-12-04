@@ -1,5 +1,7 @@
 # Trademark policy
 
+> **Outlap compliance note (2026-12-04):** This repository is a modified version offered to players, so it does **not** use the LibreCorsa name, the official logos, `LibreCorsa.exe`, or `org.librecorsa.app`. The public product name is **Outlap**. Branding lives in `public/branding/` as Outlap marks. Plain-text credit such as “based on LibreCorsa” / “a fork of LibreCorsa” is used as this policy allows. The original policy text follows, unchanged, so the upstream rules stay visible.
+
 LibreCorsa's code is free to use, change and share under its licence (AGPL-3.0-or-later; code released before 15 November 2026 under MIT). The name and the logos are not covered by that licence. They tell players which game is the official one, so this page sets out how others may use them.
 
 *Last updated 30 November 2026.*

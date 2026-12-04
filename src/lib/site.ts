@@ -1,53 +1,43 @@
-/** Public address of the hosted game, for canonical URLs, the sitemap and share cards */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://librecorsa.org").replace(/\/+$/, "");
+/** Public address of this hosted fork, for canonical URLs, the sitemap and share cards */
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://outlap.pages.dev").replace(/\/+$/, "");
 
-export const SITE_NAME = "LibreCorsa";
-export const SITE_TITLE = "LibreCorsa: free open-source racing simulator in your browser";
+export const SITE_NAME = "Outlap";
+export const SITE_TITLE = "Outlap: free open-source racing simulator in your browser";
 export const SITE_DESCRIPTION =
-  "Free, open-source sim racing in your browser: 500 Hz physics, open-wheelers and a GT3, AI races, multiplayer and wheel force feedback. Nothing to install.";
-export const REPO_URL = "https://github.com/librecorsa/librecorsa";
+  "An unofficial, non-commercial fork of LibreCorsa. Free, open-source sim racing in your browser: 500 Hz physics, the LC25 and LC26 prototypes, and RISE Motordrome. Nothing to install.";
+export const REPO_URL = "https://github.com/nepp-an/outlap";
+/** Upstream project this fork is based on */
+export const UPSTREAM_NAME = "LibreCorsa";
+export const UPSTREAM_URL = "https://librecorsa.org";
+export const UPSTREAM_REPO_URL = "https://github.com/librecorsa/librecorsa";
+export const UPSTREAM_DOCS_URL = "https://docs.librecorsa.org";
 /** Where a rights holder asks for an asset to be credited, corrected or removed */
-export const TAKEDOWN_URL = `${REPO_URL}/issues/new?template=takedown-request.yml`;
-/** Voluntary tips (same as .github/FUNDING.yml); unlocks nothing in the game but the Supporter badge, the assets are non-commercial */
+export const TAKEDOWN_URL = `${REPO_URL}/issues/new`;
+/** Tips go to the original LibreCorsa author; this fork is non-commercial and unlocks nothing */
 export const SUPPORT_URL = "https://buymeacoffee.com/alpyalayg";
-/** Monthly support: the membership levels on the same page */
 export const SUPPORT_MONTHLY_URL = "https://buymeacoffee.com/alpyalayg/membership";
-/** Where to write to me: the press page, privacy requests and mods sent in from the home page's About section */
-export const CONTACT_EMAIL = "contact@alpyalay.org";
-/** Porting guides, app IDs and how the physics work (docs-site/, built from docs/) */
-export const DOCS_URL = "https://docs.librecorsa.org";
-/** The docs pages players look for most (docs-site/pages.mjs slugs), linked from the home page */
+/** Contact for this fork: GitHub issues. Do not use the upstream author's inbox as if it were ours. */
+export const CONTACT_EMAIL = "";
+export const CONTACT_URL = `${REPO_URL}/issues`;
+/** Upstream docs (porting guides and how the physics work). This fork does not host its own docs site. */
+export const DOCS_URL = UPSTREAM_DOCS_URL;
 export const DOCS_FAQ_URL = `${DOCS_URL}/faq/`;
 export const DOCS_CONTROLS_URL = `${DOCS_URL}/playing/controls/`;
-/** Private vulnerability reports (SECURITY.md, /.well-known/security.txt) */
-export const SECURITY_REPORT_URL = `${REPO_URL}/security/advisories/new`;
-/**
- * A GitHub issue reporting a board lap (.github/ISSUE_TEMPLATE/lap-report.yml), titled "[Lap Issue] driver · circuit ·
- * car · time" with the lap's details filled in
- */
+export const SECURITY_REPORT_URL = `${REPO_URL}/issues`;
+
 export function lapReportUrl(lap: { driver: string; circuit: string; car: string; lapTime: string; lapId: string }): string {
   const what = `${lap.circuit} · ${lap.car} · ${lap.lapTime}`;
   const q = new URLSearchParams({
-    template: "lap-report.yml",
     title: `[Lap Issue] ${lap.driver} · ${what}`,
-    driver: lap.driver,
-    lap: what,
-    "lap-id": lap.lapId,
+    body: `Driver: ${lap.driver}\nLap: ${what}\nLap id: ${lap.lapId}`,
   });
   return `${REPO_URL}/issues/new?${q.toString()}`;
 }
-/** My own accounts, where I post about the game; they link back to the site */
+
+/** Links shown as this fork's presence; the original author's accounts stay on the official site */
 export const AUTHOR_LINKS = [
-  { label: "YouTube", href: "https://www.youtube.com/@KhazAlp" },
-  { label: "X", href: "https://x.com/alpyalay" },
+  { label: "Source", href: REPO_URL },
+  { label: "LibreCorsa", href: UPSTREAM_URL },
 ] as const;
-/**
- * Every account of mine, for search engines only (the schema.org data in the root layout): tying them to the site
- * tells search which LibreCorsa site is mine. The pages themselves link AUTHOR_LINKS alone
- */
-export const AUTHOR_PROFILES = [
-  "https://github.com/KhazP",
-  ...AUTHOR_LINKS.map(({ href }) => href),
-  "https://www.tiktok.com/@alpyalay",
-  "https://www.reddit.com/user/qwertyalp1020",
-] as const;
+
+export const AUTHOR_PROFILES = [REPO_URL, UPSTREAM_REPO_URL] as const;

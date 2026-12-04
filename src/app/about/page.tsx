@@ -3,12 +3,9 @@ import Link from "next/link";
 import { GAME_FACTS } from "@/components/home/home-data";
 import { LEAD, READ, SiteIntro, SitePage, SiteSection, TEXT_LINK } from "@/components/home/SitePage";
 import enHome from "@/i18n/messages/en/home.json";
-import { CONTACT_EMAIL, DOCS_URL, REPO_URL, SITE_NAME } from "@/lib/site";
+import { CONTACT_URL, DOCS_URL, REPO_URL, SITE_NAME, UPSTREAM_REPO_URL, UPSTREAM_URL } from "@/lib/site";
 
-// What LibreCorsa is and what signing in is for, as a page that reads the same without running any script: the home
-// page's About tab says the same only once the page runs. It is also the home page link on Google's sign-in consent
-// screen, which Google's review reads this way.
-const DESCRIPTION = "What LibreCorsa is, what is in it, and what signing in is for.";
+const DESCRIPTION = "What Outlap is: an unofficial, non-commercial fork of LibreCorsa, what is in this build, and where to find the source.";
 
 export const metadata: Metadata = {
   title: "About",
@@ -23,13 +20,24 @@ export default function AboutPage() {
     <SitePage>
       <SiteIntro title={`About ${SITE_NAME}`}>
         <p className={LEAD}>
-          {SITE_NAME} is a free, open-source racing simulator that runs in your browser. Drive hot laps, career seasons, time
-          trials and races against AI, join multiplayer rooms and post lap times online, on a computer, phone or tablet, with
-          nothing to install.
+          {SITE_NAME} is a free, open-source racing simulator that runs in your browser. It is an unofficial,
+          non-commercial fork of{" "}
+          <a href={UPSTREAM_URL} className={TEXT_LINK}>
+            LibreCorsa
+          </a>{" "}
+          by Alp Yalay. This copy is not the official LibreCorsa site, and it is not affiliated with Formula 1, the FIA,
+          any team, or any circuit official.
         </p>
       </SiteIntro>
 
-      <SiteSection id="game" title="What is in it">
+      <SiteSection id="game" title="What is in this build">
+        <p className={READ}>
+          This fork ships only what the public repository already carries: the LC25 and LC26 prototypes, and RISE
+          Motordrome (full and short layouts). It does not mirror the other cars and circuits hosted on librecorsa.org.
+          Drive hot laps, time trials and races against AI; lap times stay in your browser. Friend rooms can still use
+          the game&apos;s public PeerJS broker (that broker can see participant IP addresses). There is no Outlap
+          account, online board, or scheduled race server on this host.
+        </p>
         <p className={READ}>
           Every{" "}
           <Link href="/cars" className={TEXT_LINK}>
@@ -54,53 +62,44 @@ export default function AboutPage() {
         </dl>
       </SiteSection>
 
-      <SiteSection id="accounts" title="Accounts and sign-in">
+      <SiteSection id="source" title="Source and licence">
         <p className={READ}>
-          You don’t need an account to play. An account is optional: signing in with Google, Discord, Steam or a passkey
-          keeps your driver names and save the same on every device you play on.
-        </p>
-        <p className={READ}>
-          Signing in with Google asks only for Google’s basic sign-in. {SITE_NAME} keeps the id Google gives your account
-          and uses it only to sign you in. It never receives or stores your email, name or photo, and nothing about your
-          account is shared, sold or used for advertising.{" "}
-          <Link href="/privacy" className={TEXT_LINK}>
-            The privacy policy
-          </Link>{" "}
-          says what an account stores and how to delete it.
-        </p>
-      </SiteSection>
-
-      <SiteSection id="maker" title="Who makes it">
-        <p className={READ}>
-          {SITE_NAME} is a one-person project. Its code is open source on{" "}
+          Corresponding source for this modified version is published under GNU Affero GPL v3 or later at{" "}
           <a href={REPO_URL} className={TEXT_LINK}>
-            GitHub
+            {REPO_URL.replace("https://", "")}
           </a>
-          , and the{" "}
+          . The upstream project is{" "}
+          <a href={UPSTREAM_REPO_URL} className={TEXT_LINK}>
+            github.com/librecorsa/librecorsa
+          </a>
+          . The{" "}
           <a href={DOCS_URL} className={TEXT_LINK}>
-            docs
+            official docs
           </a>{" "}
-          explain how it works. For questions, email{" "}
-          <a href={`mailto:${CONTACT_EMAIL}`} className={TEXT_LINK}>
-            {CONTACT_EMAIL}
+          still describe how the simulator works. Questions about this fork:{" "}
+          <a href={CONTACT_URL} className={TEXT_LINK}>
+            open an issue
           </a>
           .
         </p>
         <p className={READ}>
-          This site, librecorsa.org, is the only official one. librecorsa.com and other guide sites using the name are run
-          by other people.
+          RISE Motordrome is by Alp Yalay (LibreCorsa),{" "}
+          <a href={UPSTREAM_URL} className={TEXT_LINK}>
+            https://librecorsa.org
+          </a>
+          , licensed under{" "}
+          <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" className={TEXT_LINK}>
+            CC BY-NC-SA 4.0
+          </a>
+          . This site is non-commercial: no ads, no paid unlocks, no paywall.
         </p>
         <p className={READ}>
-          <Link href="/stats" className={TEXT_LINK}>
-            Public stats
+          <Link href="/privacy" className={TEXT_LINK}>
+            Privacy policy
           </Link>
           {" · "}
           <Link href="/press" className={TEXT_LINK}>
             Press &amp; media
-          </Link>
-          {" · "}
-          <Link href="/privacy" className={TEXT_LINK}>
-            Privacy policy
           </Link>
         </p>
       </SiteSection>

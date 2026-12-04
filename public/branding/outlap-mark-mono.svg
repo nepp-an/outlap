@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 116 116" width="128" height="128" role="img" aria-label="Outlap">
+  <title>Outlap</title>
+  <rect x="8" y="8" width="112" height="112" rx="30" fill="currentColor"/>
+  <path d="M36 40 C24 40 16 50 16 64 C16 78 24 88 36 88 L92 88 C104 88 112 78 112 64 C112 50 104 40 92 40 Z M36 54 C32 54 28 58 28 64 C28 70 32 74 36 74 L92 74 C96 74 100 70 100 64 C100 58 96 54 92 54 Z" fill="#000" fill-rule="evenodd"/>
+  <path d="M96 44 L96 84" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+</svg>

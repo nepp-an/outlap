@@ -1,70 +1,64 @@
 <div align="center">
 
-<img src="docs/media/banner.png" alt="LibreCorsa: open-source 500 Hz motorsport sim" width="100%" />
+<img src="public/press/banner.png" alt="Outlap: unofficial fork of LibreCorsa" width="100%" />
 
 <p>
-  <a href="https://librecorsa.org/"><b>▶&nbsp; Play in your browser</b></a>
+  <a href="https://outlap.pages.dev/"><b>▶&nbsp; Play Outlap</b></a>
   &nbsp;·&nbsp;
-  <a href="https://librecorsa.org/download">Download</a>
+  <a href="https://outlap.pages.dev/play">Play now</a>
   &nbsp;·&nbsp;
-  <a href="https://librecorsa.org/cars">Cars</a>
+  <a href="https://outlap.pages.dev/about">About</a>
   &nbsp;·&nbsp;
-  <a href="https://librecorsa.org/circuits">Circuits</a>
+  <a href="https://github.com/nepp-an/outlap">Source</a>
   &nbsp;·&nbsp;
-  <a href="https://librecorsa.org/stats">Stats</a>
-  &nbsp;·&nbsp;
-  <a href="https://docs.librecorsa.org/">Docs</a>
-  &nbsp;·&nbsp;
-  <a href="https://docs.librecorsa.org/faq/">FAQ</a>
-  &nbsp;·&nbsp;
-  <a href="#features">Features</a>
-  &nbsp;·&nbsp;
-  <a href="#controls">Controls</a>
-  &nbsp;·&nbsp;
-  <a href="#development">Development</a>
+  <a href="https://librecorsa.org/">Upstream LibreCorsa</a>
   &nbsp;·&nbsp;
   <a href="CREDITS.md">Credits</a>
+  &nbsp;·&nbsp;
+  <a href="LICENSE">Licence</a>
 </p>
 
 <p>
-  <a href="https://github.com/librecorsa/librecorsa/actions/workflows/deploy-pages.yml"><img alt="Build and deploy" src="https://github.com/librecorsa/librecorsa/actions/workflows/deploy-pages.yml/badge.svg" /></a>
-  <a href="LICENSE"><img alt="AGPL-3.0 license" src="https://img.shields.io/badge/code-AGPL--3.0-CCFF00?labelColor=08090D" /></a>
-  <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-F5F7FA?labelColor=08090D&logo=nextdotjs&logoColor=white" />
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-WebGL2-00E5FF?labelColor=08090D&logo=threedotjs&logoColor=white" />
-  <img alt="Physics at 500 Hz" src="https://img.shields.io/badge/physics-500%20Hz-FF2A3C?labelColor=08090D" />
-  <a href="https://buymeacoffee.com/alpyalayg"><img alt="Buy me a coffee" src="https://img.shields.io/badge/buy%20me%20a%20coffee-alpyalayg-FFDD00?labelColor=08090D&logo=buymeacoffee&logoColor=white" /></a>
+  <a href="LICENSE"><img alt="AGPL-3.0 license" src="https://img.shields.io/badge/code-AGPL--3.0-E8A317?labelColor=10161F" /></a>
+  <img alt="Non-commercial" src="https://img.shields.io/badge/assets-non--commercial-C46B2D?labelColor=10161F" />
+  <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-F3EDE3?labelColor=10161F" />
 </p>
 
 </div>
 
-<p align="center">
-  <a href="https://librecorsa.org/media/librecorsa-trailer.mp4"><img src="docs/media/trailer-poster.jpg" alt="Watch the 40-second LibreCorsa trailer" width="100%" /></a>
-</p>
+# Outlap
 
-**LibreCorsa** is an open-source racing simulator that runs entirely in the browser. It has 500 Hz vehicle dynamics, a thermal tyre model, 2026-, 2025- and 2007-regulation open-wheelers, two GT3 cars, two prototypes, six classic racing cars and two road cars. There are twenty circuits (35 layouts) and two hill climbs, career mode, time trials, AI races with pit stops, ghosts, lap telemetry and replays, peer-to-peer multiplayer, an open online race every 20 minutes, and 12 languages. It works with a keyboard, gamepad, touch screen or a force-feedback wheel, with optional triple-monitor and WebXR VR support. Nothing to install: the game is a static site, and an optional Cloudflare Worker runs the online side.
+**Outlap** is an unofficial, non-commercial fork of [LibreCorsa](https://librecorsa.org/) by Alp Yalay. It is a free, open-source racing simulator that runs in the browser (500 Hz vehicle dynamics). This fork is **not** the official LibreCorsa site, and it is **not** affiliated with Formula 1, the FIA, any team, or any circuit official.
 
-<p align="center">
-  <img src="docs/media/race-grid-rise.jpg" alt="Lined up on the grid at RISE Motordrome against five AI cars" width="100%" />
-</p>
+## This fork’s scope
 
-<table>
-  <tr>
-    <td width="33%"><img src="docs/media/title-menu.jpg" alt="Title menu" /></td>
-    <td width="33%"><img src="docs/media/on-track.jpg" alt="On track at RISE Motordrome" /></td>
-    <td width="33%"><img src="docs/media/loading-rise.jpg" alt="Loading RISE Motordrome" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Title menu</sub></td>
-    <td align="center"><sub>RISE Motordrome</sub></td>
-    <td align="center"><sub>Every circuit draws itself while it loads</sub></td>
-  </tr>
-</table>
+- **Play:** static site on Cloudflare Pages at [outlap.pages.dev](https://outlap.pages.dev/). Single-player, AI races, and local lap times. Friend rooms can still use the game’s public PeerJS broker (that broker can see IP addresses). There is no Outlap account server, online board, or Durable Objects backend.
+- **Content in this repository only:** LC25 Prototype, LC26 Prototype, and RISE Motordrome (full and short layouts). Official cars and circuits that live only on librecorsa.org are **not** mirrored here.
+- **Name and marks:** product name is Outlap. Official LibreCorsa logos and confusing names are not used. You may see the plain-text credit “a fork of LibreCorsa”.
+- **Licence:** corresponding source is published here under **AGPL-3.0-or-later** ([LICENSE](LICENSE)). Upstream: [github.com/librecorsa/librecorsa](https://github.com/librecorsa/librecorsa).
+- **Non-commercial:** no ads, no paid unlocks, no paywall. RISE Motordrome is [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): “RISE Motordrome by Alp Yalay (LibreCorsa), https://librecorsa.org”.
+- **LC26 engine sound:** the earlier “F1 2026 Sound Pack” samples and the `public/lc26/audio/` fallback (credit pending) are **not** shipped. Both use a project-synthesized bank from `scripts/audio/synth_f1_2025_bank.py` (AGPL-3.0-or-later). See [CREDITS.md](CREDITS.md).
 
-> LibreCorsa is an independent fan project. It is not affiliated with Formula 1, the FIA, any team or any circuit.
->
-> The only official site is [librecorsa.org](https://librecorsa.org/). librecorsa.com and other sites using the name are not mine.
+If you only want to play the full official catalogue, use [librecorsa.org](https://librecorsa.org/).
+
+## Source
+
+- This fork: [https://github.com/nepp-an/outlap](https://github.com/nepp-an/outlap)
+- Upstream: [https://github.com/librecorsa/librecorsa](https://github.com/librecorsa/librecorsa)
+
+## Build and deploy
+
+```bash
+npm ci
+npm run build   # static export into ./out
+```
+
+Do not set `NEXT_PUBLIC_HOSTED_CONTENT=1` unless you lawfully have the extra hosted files; this fork does not. Deploy the `./out` directory to the Cloudflare Pages project `outlap` (`*.pages.dev`). Optional: `NEXT_PUBLIC_SITE_URL=https://outlap.pages.dev`.
+
+The sections below come from the upstream README and still describe the LibreCorsa project and its full official catalogue. They are kept as technical documentation of the simulator. They do **not** mean this fork ships every official car, circuit, app, or online service.
 
 ---
+
 
 ## Download apps
 

@@ -1,7 +1,7 @@
 {
-  "name": "librecorsa",
+  "name": "outlap",
   "version": "0.2.0",
-  "description": "Open-source, browser-based motorsport simulator with 500 Hz vehicle dynamics.",
+  "description": "Outlap: unofficial, non-commercial fork of LibreCorsa. Open-source browser racing simulator with 500 Hz vehicle dynamics.",
   "license": "AGPL-3.0-or-later",
   "private": true,
   "scripts": {
@@ -24,7 +24,7 @@
     "venue-heroes": "node --disable-warning=THREE_CJS_DEPRECATED --import tsx scripts/tracks/render-venue-heroes.ts",
     "press-kit": "node --import tsx scripts/site/build-press-kit.ts",
     "home-outlines": "node --import tsx scripts/site/build-home-outlines.ts",
-    "brand": "node --import tsx scripts/site/build-brand.ts",
+    "brand": "node scripts/site/build-outlap-brand.mjs",
     "i18n:status": "node --import tsx scripts/i18n/status.ts",
     "i18n:missing": "node --import tsx scripts/i18n/missing.ts",
     "i18n:merge": "node --import tsx scripts/i18n/merge.ts",

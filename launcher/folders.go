@@ -21,7 +21,7 @@ import (
 // toolchain, the update and the log go in the per-user config folder (profileRoot).
 
 // appFolderName is the folder in Documents and in the config folder
-const appFolderName = "LibreCorsa"
+const appFolderName = "Outlap"
 
 // programDir is the folder holding the program's own files: the launcher's own folder, or the app bundle's
 // Contents/Resources when it runs from Contents/MacOS ("" if unknown)

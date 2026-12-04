@@ -16,18 +16,18 @@ import {
   RISE_PRESS_KIT_ZIP,
   RISE_RENDERS,
 } from "@/lib/press";
-import { CONTACT_EMAIL, DOCS_URL, REPO_URL, SITE_NAME } from "@/lib/site";
+import { CONTACT_URL, DOCS_URL, REPO_URL, SITE_NAME, UPSTREAM_URL } from "@/lib/site";
 import { CoverageList } from "./CoverageList";
 import { PlayerNumbers } from "./PlayerNumbers";
 import { CARD, CARD_ICON, CARD_LINK, day } from "./press-ui";
 
-const DESCRIPTION = "Coverage of LibreCorsa, the free browser racing sim, plus a press kit: facts, logos, screenshots and the trailer.";
+const DESCRIPTION = "Outlap press kit and facts. Outlap is an unofficial, non-commercial fork of LibreCorsa.";
 // The share card from src/app/opengraph-image.jpg: file-based images only cover the home page, so it's named here
 const SHARE_IMAGE = {
   url: "/opengraph-image.jpg",
   width: 1200,
   height: 630,
-  alt: "A LibreCorsa open-wheeler on the start-finish straight of RISE Motordrome",
+  alt: "Outlap: unofficial fork of LibreCorsa, free open-source racing sim in your browser",
 };
 
 export const metadata: Metadata = {
@@ -59,13 +59,13 @@ const FACTS: [string, React.ReactNode][] = [
   [
     "Website",
     <Link key="site" href="/" translate="no" className={TEXT_LINK}>
-      librecorsa.org
+      outlap.pages.dev
     </Link>,
   ],
   [
     "Source",
     <a key="src" href={REPO_URL} translate="no" className={TEXT_LINK}>
-      github.com/librecorsa/librecorsa
+      github.com/nepp-an/outlap
     </a>,
   ],
   [
@@ -83,10 +83,10 @@ const RISE_KIT_MB = zipMb(RISE_PRESS_KIT_ZIP);
 const RISE_AERIAL = RISE_RENDERS.find((r) => r.file === "rise-aerial.jpg")!;
 
 const BRAND_FILES = [
-  { label: "Logo", detail: "SVG", href: "/branding/librecorsa-logo.svg" },
-  { label: "Logo on light", detail: "SVG", href: "/branding/librecorsa-logo-on-light.svg" },
-  { label: "Logo in one colour", detail: "SVG", href: "/branding/librecorsa-logo-mono.svg" },
-  { label: "Emblem", detail: "SVG", href: "/branding/librecorsa-mark.svg" },
+  { label: "Logo", detail: "SVG", href: "/branding/outlap-logo.svg" },
+  { label: "Logo on light", detail: "SVG", href: "/branding/outlap-logo-on-light.svg" },
+  { label: "Logo in one colour", detail: "SVG", href: "/branding/outlap-logo-mono.svg" },
+  { label: "Emblem", detail: "SVG", href: "/branding/outlap-mark.svg" },
   { label: "App icon", detail: "PNG, 512 × 512", href: "/branding/icon-512.png" },
   { label: "Banner", detail: "PNG, 2560 × 720", href: "/press/banner.png" },
 ];
@@ -150,9 +150,9 @@ export default function PressPage() {
 
   return (
     <SitePage wide className="motion-safe:scroll-smooth">
-      <SiteIntro title="LibreCorsa in the press">
+      <SiteIntro title="Outlap press & media">
         <p className={LEAD}>
-          LibreCorsa is a free racing simulator that runs in your browser. I make it on my own. Here is what other people have
+          Outlap is an unofficial, non-commercial fork of LibreCorsa, a free racing simulator that runs in your browser. Here is the press kit for this fork, plus coverage written about the upstream project. Other people have
           written and made about it, and everything you need to cover it yourself.
         </p>
         <div className="flex flex-wrap items-center gap-3">
@@ -162,7 +162,7 @@ export default function PressPage() {
           <Button href={withBasePath(TRAILER_URL)} native variant="secondary" icon={<Icon name="play" />}>
             Trailer
           </Button>
-          <Button href={`mailto:${CONTACT_EMAIL}`} variant="ghost">
+          <Button href={CONTACT_URL} variant="ghost">
             Email me
           </Button>
         </div>
@@ -183,7 +183,7 @@ export default function PressPage() {
         {articles.length ? (
           <CoverageList items={articles} />
         ) : (
-          <p className={READ}>Nothing yet. If you write about LibreCorsa or film it, tell me and I’ll add it here.</p>
+          <p className={READ}>Nothing yet. If you write about Outlap or film it, open a GitHub issue and we can add it here.</p>
         )}
       </SiteSection>
 
@@ -266,7 +266,7 @@ export default function PressPage() {
                   </li>
                 ))}
               </ul>
-              <p className="lc-hint m-0 text-[13px]">Use these freely when writing about LibreCorsa. Please keep the logo’s colours as they are.</p>
+              <p className="lc-hint m-0 text-[13px]">Use these Outlap marks when writing about this fork. They are not official LibreCorsa logos. Please keep the colours as they are.</p>
             </section>
           </div>
         </div>
@@ -274,7 +274,7 @@ export default function PressPage() {
         <div className="grid gap-3 lg:grid-cols-2">
           <div className={`${CARD} flex flex-col gap-4 p-4.5 sm:p-6`}>
             <p className="lc-body m-0 text-[16px] leading-[1.6]">
-              LibreCorsa is a free racing simulator that runs in a web browser, with nothing to install. You drive 15 cars across
+              Outlap is a free racing simulator that runs in a web browser, with nothing to install. This fork ships the LC25 and LC26 prototypes and RISE Motordrome. The upstream project’s wider catalogue lives on librecorsa.org. You drive 15 cars across
               five classes (2026, 2025 and 2007 open-wheelers, GT3 cars, prototypes, classics and road cars) on 20 circuits and two hill
               climbs, in the dry or the rain, by day or at night. Work through a career ladder, take on weekly and permanent time
               trials, race AI drivers, set lap times against players around the world, or race friends online. It plays with a
@@ -282,7 +282,7 @@ export default function PressPage() {
               source.
             </p>
             <p className="lc-hint m-0 text-[13px]">
-              LibreCorsa is an independent fan project. It is not affiliated with Formula 1, the FIA, any team or any circuit.
+              Outlap is an unofficial fork of LibreCorsa, itself an independent fan project. It is not affiliated with Formula 1, the FIA, any team or any circuit.
             </p>
           </div>
 
@@ -369,10 +369,10 @@ export default function PressPage() {
       <SiteSection id="contact" title="Contact">
         <p className={READ}>
           For interviews, questions or footage, email me at{" "}
-          <a href={`mailto:${CONTACT_EMAIL}`} translate="no" className={TEXT_LINK}>
-            {CONTACT_EMAIL}
+          <a href={CONTACT_URL} translate="no" className={TEXT_LINK}>
+            {CONTACT_URL.replace('https://', '')}
           </a>
-          . Wrote something about LibreCorsa? Send me the link and I’ll add it to this page.
+          . Wrote something about Outlap? Open a GitHub issue with the link and we can add it to this page.
         </p>
       </SiteSection>
     </SitePage>

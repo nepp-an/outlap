@@ -1,8 +1,8 @@
 {
-  "packageId": "org.librecorsa.app",
+  "packageId": "org.outlap.app",
   "host": "librecorsa.org",
-  "name": "LibreCorsa",
-  "launcherName": "LibreCorsa",
+  "name": "Outlap",
+  "launcherName": "Outlap",
   "display": "fullscreen-sticky",
   "themeColor": "#08090D",
   "themeColorDark": "#08090D",
@@ -13,9 +13,9 @@
   "backgroundColor": "#08090D",
   "enableNotifications": false,
   "startUrl": "/play",
-  "iconUrl": "https://librecorsa.org/branding/icon-512.png",
-  "maskableIconUrl": "https://librecorsa.org/branding/icon-maskable-512.png",
-  "monochromeIconUrl": "https://librecorsa.org/branding/icon-monochrome-512.png",
+  "iconUrl": "https://outlap.pages.dev/branding/icon-512.png",
+  "maskableIconUrl": "https://outlap.pages.dev/branding/icon-maskable-512.png",
+  "monochromeIconUrl": "https://outlap.pages.dev/branding/icon-monochrome-512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
     "path": "../../_android-signing/librecorsa-upload.jks",
@@ -27,18 +27,18 @@
     {
       "name": "Drive",
       "shortName": "Drive",
-      "url": "https://librecorsa.org/play",
-      "chosenIconUrl": "https://librecorsa.org/branding/icon-192.png"
+      "url": "https://outlap.pages.dev/play",
+      "chosenIconUrl": "https://outlap.pages.dev/branding/icon-192.png"
     },
     {
       "name": "Weekly & Boards",
       "shortName": "Boards",
-      "url": "https://librecorsa.org/",
-      "chosenIconUrl": "https://librecorsa.org/branding/icon-192.png"
+      "url": "https://outlap.pages.dev/",
+      "chosenIconUrl": "https://outlap.pages.dev/branding/icon-192.png"
     }
   ],
   "generatorApp": "bubblewrap-cli",
-  "webManifestUrl": "https://librecorsa.org/manifest.webmanifest",
+  "webManifestUrl": "https://outlap.pages.dev/manifest.webmanifest",
   "fallbackType": "customtabs",
   "features": {},
   "alphaDependencies": {
@@ -47,7 +47,7 @@
   "enableSiteSettingsShortcut": true,
   "isChromeOSOnly": false,
   "isMetaQuest": false,
-  "fullScopeUrl": "https://librecorsa.org/",
+  "fullScopeUrl": "https://outlap.pages.dev/",
   "minSdkVersion": 24,
   "orientation": "landscape",
   "fingerprints": [

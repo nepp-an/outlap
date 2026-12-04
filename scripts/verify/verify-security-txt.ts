@@ -5,7 +5,7 @@
  *   npx tsx scripts/verify/verify-security-txt.ts
  */
 import { SECURITY_TXT_VALID_DAYS, securityTxt } from '../../src/lib/security-txt';
-import { CONTACT_EMAIL, SECURITY_REPORT_URL } from '../../src/lib/site';
+import { CONTACT_URL, SECURITY_REPORT_URL, SITE_URL } from '../../src/lib/site';
 
 const failures: string[] = [];
 const check = (name: string, ok: boolean, detail = '') => {
@@ -27,7 +27,7 @@ const all = (name: string) => fields.filter(([k]) => k === name).map(([, v]) => 
 check('every line is "Field: value"', fields.every(([k, v]) => /^[A-Za-z-]+$/.test(k) && v.length > 0));
 check('ends with a newline', text.endsWith('\n'));
 check('the advisory form is a contact', all('Contact').includes(SECURITY_REPORT_URL));
-check('the contact address is a mailto contact', all('Contact').includes(`mailto:${CONTACT_EMAIL}`));
+check('the contact address is the fork issue tracker', all('Contact').includes(CONTACT_URL));
 check('every web address is https', fields.every(([k, v]) => (k === 'Contact' && v.startsWith('mailto:')) || !/^[a-z]+:/.test(v) || v.startsWith('https://')));
 
 const expires = all('Expires');
@@ -39,7 +39,7 @@ check('Expires is the valid-days window after the build', Math.abs(days - SECURI
 check('Expires is under a year ahead (RFC 9116 2.5.5)', days > 0 && days < 365);
 
 const canonical = all('Canonical');
-check('Canonical is the file on librecorsa.org', canonical.length === 1 && canonical[0] === 'https://librecorsa.org/.well-known/security.txt', canonical.join(', '));
+check('Canonical is the file on this site', canonical.length === 1 && canonical[0] === `${SITE_URL}/.well-known/security.txt`, canonical.join(', '));
 check('Policy points at SECURITY.md', all('Policy').length === 1 && all('Policy')[0].endsWith('/SECURITY.md'));
 check('Preferred-Languages appears at most once', all('Preferred-Languages').length <= 1);
 

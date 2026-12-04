@@ -12,7 +12,8 @@
 
 import { withBasePath } from '@/lib/base-path';
 
-export const LC26_AUDIO_DIR = '/lc26/audio/';
+/** Outlap: both LC26 banks use the project-synthesized bank at /cars/f12026/audio/. */
+export const LC26_AUDIO_DIR = '/cars/f12026/audio/';
 
 interface LoopEntry {
   file: string;

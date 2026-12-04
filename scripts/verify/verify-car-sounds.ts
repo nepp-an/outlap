@@ -77,8 +77,8 @@ const MAX_BANK_BYTES = Math.round(3.4 * 1024 * 1024);
 
 console.log("1. Registry CarSoundSource wiring & legacy LC26 preservation");
 check(
-  "Legacy public/lc26/audio/manifest.json remains in place",
-  existsSync(join("public", "lc26", "audio", "manifest.json")) && LC26_SOUND.assetDir === "/lc26/audio/"
+  "LC26 fallback bank now points at the project-synthesized f12026 bank",
+  existsSync(join("public", "cars", "f12026", "audio", "manifest.json")) && LC26_SOUND.assetDir === "/cars/f12026/audio/"
 );
 
 for (const car of CARS) {
