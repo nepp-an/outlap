@@ -3,11 +3,11 @@
 <img src="public/press/banner.png" alt="Outlap: unofficial fork of LibreCorsa" width="100%" />
 
 <p>
-  <a href="https://outlap.pages.dev/"><b>▶&nbsp; Play Outlap</b></a>
+  <a href="https://outlap-1nd.pages.dev/"><b>▶&nbsp; Play Outlap</b></a>
   &nbsp;·&nbsp;
-  <a href="https://outlap.pages.dev/play">Play now</a>
+  <a href="https://outlap-1nd.pages.dev/play">Play now</a>
   &nbsp;·&nbsp;
-  <a href="https://outlap.pages.dev/about">About</a>
+  <a href="https://outlap-1nd.pages.dev/about">About</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/nepp-an/outlap">Source</a>
   &nbsp;·&nbsp;
@@ -32,7 +32,7 @@
 
 ## This fork’s scope
 
-- **Play:** static site on Cloudflare Pages at [outlap.pages.dev](https://outlap.pages.dev/). Single-player, AI races, and local lap times. Friend rooms can still use the game’s public PeerJS broker (that broker can see IP addresses). There is no Outlap account server, online board, or Durable Objects backend.
+- **Play:** static site on Cloudflare Pages at [outlap-1nd.pages.dev](https://outlap-1nd.pages.dev/). Single-player, AI races, and local lap times. Friend rooms can still use the game’s public PeerJS broker (that broker can see IP addresses). There is no Outlap account server, online board, or Durable Objects backend.
 - **Content in this repository only:** LC25 Prototype, LC26 Prototype, and RISE Motordrome (full and short layouts). Official cars and circuits that live only on librecorsa.org are **not** mirrored here.
 - **Name and marks:** product name is Outlap. Official LibreCorsa logos and confusing names are not used. You may see the plain-text credit “a fork of LibreCorsa”.
 - **Licence:** corresponding source is published here under **AGPL-3.0-or-later** ([LICENSE](LICENSE)). Upstream: [github.com/librecorsa/librecorsa](https://github.com/librecorsa/librecorsa).
@@ -53,7 +53,7 @@ npm ci
 npm run build   # static export into ./out
 ```
 
-Do not set `NEXT_PUBLIC_HOSTED_CONTENT=1` unless you lawfully have the extra hosted files; this fork does not. Deploy the `./out` directory to the Cloudflare Pages project `outlap` (`*.pages.dev`). Optional: `NEXT_PUBLIC_SITE_URL=https://outlap.pages.dev`.
+Do not set `NEXT_PUBLIC_HOSTED_CONTENT=1` unless you lawfully have the extra hosted files; this fork does not. Deploy the `./out` directory to the Cloudflare Pages project `outlap` (`*.pages.dev`). Optional: `NEXT_PUBLIC_SITE_URL=https://outlap-1nd.pages.dev`.
 
 The sections below come from the upstream README and still describe the LibreCorsa project and its full official catalogue. They are kept as technical documentation of the simulator. They do **not** mean this fork ships every official car, circuit, app, or online service.
 

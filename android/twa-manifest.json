@@ -13,9 +13,9 @@
   "backgroundColor": "#08090D",
   "enableNotifications": false,
   "startUrl": "/play",
-  "iconUrl": "https://outlap.pages.dev/branding/icon-512.png",
-  "maskableIconUrl": "https://outlap.pages.dev/branding/icon-maskable-512.png",
-  "monochromeIconUrl": "https://outlap.pages.dev/branding/icon-monochrome-512.png",
+  "iconUrl": "https://outlap-1nd.pages.dev/branding/icon-512.png",
+  "maskableIconUrl": "https://outlap-1nd.pages.dev/branding/icon-maskable-512.png",
+  "monochromeIconUrl": "https://outlap-1nd.pages.dev/branding/icon-monochrome-512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {
     "path": "../../_android-signing/librecorsa-upload.jks",
@@ -27,18 +27,18 @@
     {
       "name": "Drive",
       "shortName": "Drive",
-      "url": "https://outlap.pages.dev/play",
-      "chosenIconUrl": "https://outlap.pages.dev/branding/icon-192.png"
+      "url": "https://outlap-1nd.pages.dev/play",
+      "chosenIconUrl": "https://outlap-1nd.pages.dev/branding/icon-192.png"
     },
     {
       "name": "Weekly & Boards",
       "shortName": "Boards",
-      "url": "https://outlap.pages.dev/",
-      "chosenIconUrl": "https://outlap.pages.dev/branding/icon-192.png"
+      "url": "https://outlap-1nd.pages.dev/",
+      "chosenIconUrl": "https://outlap-1nd.pages.dev/branding/icon-192.png"
     }
   ],
   "generatorApp": "bubblewrap-cli",
-  "webManifestUrl": "https://outlap.pages.dev/manifest.webmanifest",
+  "webManifestUrl": "https://outlap-1nd.pages.dev/manifest.webmanifest",
   "fallbackType": "customtabs",
   "features": {},
   "alphaDependencies": {
@@ -47,7 +47,7 @@
   "enableSiteSettingsShortcut": true,
   "isChromeOSOnly": false,
   "isMetaQuest": false,
-  "fullScopeUrl": "https://outlap.pages.dev/",
+  "fullScopeUrl": "https://outlap-1nd.pages.dev/",
   "minSdkVersion": 24,
   "orientation": "landscape",
   "fingerprints": [

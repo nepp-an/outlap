@@ -1,5 +1,5 @@
 /** Public address of this hosted fork, for canonical URLs, the sitemap and share cards */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://outlap.pages.dev").replace(/\/+$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://outlap-1nd.pages.dev").replace(/\/+$/, "");
 
 export const SITE_NAME = "Outlap";
 export const SITE_TITLE = "Outlap: free open-source racing simulator in your browser";

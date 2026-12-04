@@ -59,7 +59,7 @@ const FACTS: [string, React.ReactNode][] = [
   [
     "Website",
     <Link key="site" href="/" translate="no" className={TEXT_LINK}>
-      outlap.pages.dev
+      outlap-1nd.pages.dev
     </Link>,
   ],
   [
